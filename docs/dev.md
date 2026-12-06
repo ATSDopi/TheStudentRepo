@@ -20,6 +20,7 @@ Cloud credits, developer tools and **permanent free tiers** — the category whe
 | **IBM SkillsBuild / Academic** | Free courses + digital badges + cloud/AI tools | School email | [skillsbuild.org](https://skillsbuild.org) |
 | **Alteryx SparkED** | Free Designer license + data training for students | School email | [alteryx.com/sparked](https://www.alteryx.com/sparked) |
 | **SAS for Students** | Free SAS software + courses for academic use | Student status | [sas.com](https://www.sas.com/en_us/learn/academic-programs.html) |
+| **Simafri VPS for Students** | Free VPS (1 vCPU, 2 GB RAM, 20 GB NVMe, root SSH) for 10 months, at partner schools of Fondation Simafri | Application (school confirms enrollment) | [simafri.com/en/free-vps-for-students](https://www.simafri.com/en/free-vps-for-students/) |
 
 ## 🆓 Free for everyone — no student status needed
 
