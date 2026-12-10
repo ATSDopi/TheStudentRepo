@@ -41,6 +41,7 @@
 | **Mural** | Free accounts for university students | Application form | [mural.co](https://www.mural.co/education) |
 | **Mathpix** | Scan math/PDF → LaTeX; student discount | School email | [mathpix.com](https://mathpix.com) |
 | ⭐ **Framer for Students** | Free Basic plan (~$120/yr) — portfolio/personal site, renewable yearly | Application (student ID) | [framer.com/education/students](https://www.framer.com/education/students/) |
+| **Liite for Education** | **-60%** on yearly Pro ($28.80/yr instead of $72) and Business ($57.60/yr instead of $144): portfolio, link-in-bio, class or club site. Students and educators | School email | [liite.co/education](https://liite.co/education) |
 | **Camtasia + Snagit** | Student bundle ~$45/yr (screen recording/editing) | Student Beans / edu verification | [techsmith.com](https://www.techsmith.com) |
 | **Reaper** | $60 discounted license for personal/education use | — | [reaper.fm](https://www.reaper.fm) |
 | **Steinberg (Cubase)** | Education editions at ~-40-50% | Student status | [steinberg.net](https://www.steinberg.net) |
