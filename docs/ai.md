@@ -35,6 +35,7 @@ Student-verified AI offers plus the best free tiers. "Verify via" tells you how 
 | **Ollama / LM Studio** | Run models locally | Fully free | [ollama.com](https://ollama.com) |
 | **Google AI Studio** | Full Gemini models free in browser + generous free API quota | Rate limits | [aistudio.google.com](https://aistudio.google.com) |
 | **Groq / OpenRouter** | Fast free-tier inference; free models on OpenRouter | Rate limits | [groq.com](https://groq.com) · [openrouter.ai](https://openrouter.ai) |
+| **Free LLM API Hub** | Open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced; no-auth JSON API + CSV | Fully free (MIT data) | [freellmapihub.com](https://freellmapihub.com/) |
 | **HuggingChat / Poe** | Free open-model chat hubs | Free tiers | [huggingface.co/chat](https://huggingface.co/chat) · [poe.com](https://poe.com) |
 | **Free image generation** | **Microsoft Designer / Bing Image Creator** · **Ideogram** · **Leonardo** | Free daily credits | [designer.microsoft.com](https://designer.microsoft.com) |
 | **Free video generation** | **Luma Dream Machine** · **Kling** · **Pika** · **Hailuo** — short AI video clips | Free daily/monthly credits, watermark | [lumalabs.ai](https://lumalabs.ai) · [klingai.com](https://klingai.com) |
