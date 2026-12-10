@@ -107,6 +107,7 @@ All fully free, no limits.
 | **DownDetector** | Is the site down for everyone or just you? | Fully free | [downdetector.com](https://downdetector.com) |
 | **Photopea** | Photoshop in the browser | Free w/ ads | [photopea.com](https://www.photopea.com) |
 | **TinyWow / iLovePDF** | PDF & file tools | Free w/ ads / limits | [tinywow.com](https://tinywow.com) · [ilovepdf.com](https://www.ilovepdf.com) |
+| **500Toolbox** | 518 free tools: PDF, image, converter, calculator and developer utilities, plus AI background remover and OCR | Free, no signup | [500toolbox.com](https://www.500toolbox.com/) |
 | **remove.bg** | Instant background removal | Free low-res only | [remove.bg](https://www.remove.bg) |
 | **Unsplash / Pexels / Pixabay** | Free stock photos & videos | Fully free | [unsplash.com](https://unsplash.com) · [pexels.com](https://www.pexels.com) · [pixabay.com](https://pixabay.com) |
 | **Google Fonts / Fontsource** | Free fonts | Fully free | [fonts.google.com](https://fonts.google.com) |
