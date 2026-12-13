@@ -65,6 +65,7 @@
 | Math & graphs | **GeoGebra** · **Desmos** · **Wolfram Alpha** | GeoGebra/Desmos fully free; Wolfram free tier | [geogebra.org](https://www.geogebra.org) · [desmos.com](https://www.desmos.com) · [wolframalpha.com](https://www.wolframalpha.com) |
 | Diagrams | **Excalidraw** · **draw.io** | Fully free | [excalidraw.com](https://excalidraw.com) · [drawio.com](https://www.drawio.com) |
 | Focus | **Cold Turkey** · Pomodoro timers | Free tier (pro one-time) | [getcoldturkey.com](https://getcoldturkey.com) |
+| Focus (body doubling) | **MySession** — browser-based body doubling and virtual coworking, with 24/7 focus rooms and scheduled group and 1-on-1 sessions | First 15 sessions free, no credit card | [mysession.club](https://mysession.club) |
 | Tasks/calendar | **Todoist** · **TickTick** · **Trello** · Google Calendar | Free tiers (task/board limits) | [todoist.com](https://todoist.com) · [trello.com](https://trello.com) |
 | File transfer | **LocalSend** · **PairDrop** (AirDrop alternatives) | Fully free | [localsend.org](https://localsend.org) · [pairdrop.net](https://pairdrop.net) |
 | Scan | **Adobe Scan** · phone-native document scan (Microsoft Lens retired in 2025) | Fully free | [adobe.com/scan](https://www.adobe.com/acrobat/mobile/scanner-app.html) |
