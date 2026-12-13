@@ -50,6 +50,7 @@
 | **British Council / Fulbright commissions / embassy sites** | Bilateral programs | country-specific |
 | **Opportunity Desk** | Programs, conferences & funding aggregator | [opportunitydesk.org](https://www.opportunitydesk.org) |
 | **After School Africa / scholars4dev** | Funding for developing countries | [afterschoolafrica.com](https://www.afterschoolafrica.com) · [scholars4dev.com](https://www.scholars4dev.com) |
+| **Insurab** | Worldwide fully funded scholarships; deadlines calendar + coverage data study (9 of 60 cover all costs) | [insurab.com](https://insurab.com/scholarship-deadlines-calendar/) |
 
 ## National aid (start here — easiest money)
 
