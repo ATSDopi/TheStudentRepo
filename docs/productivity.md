@@ -164,3 +164,4 @@ All fully free, no limits.
 | **Free forms & polls** | **Tally** (unlimited forms) · **Google Forms** · **Slido** · **Mentimeter** — surveys, signups, feedback | Free tiers | [tally.so](https://tally.so) · [slido.com](https://www.slido.com) |
 | **Lecture transcription** | **Otter.ai** (300 min/mo) · **Whisper** (local, unlimited) — record & transcribe lectures | Free tier / fully free | [otter.ai](https://otter.ai) · [github.com/openai/whisper](https://github.com/openai/whisper) |
 | **2FA apps** | **Ente Auth** · **2FAS** · **Aegis** — free authenticators, better than Google Authenticator | Fully free | [ente.io/auth](https://ente.io/auth/) · [2fas.com](https://2fas.com) |
+| Campus toolbox (Chinese) | **NOVIP** — about 100 free browser tools for university students: study, documents, images and campus life (Chinese-language site) | Fully free, no signup | [novip.site](https://novip.site) |
