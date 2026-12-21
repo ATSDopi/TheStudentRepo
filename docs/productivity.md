@@ -70,6 +70,7 @@
 | Scan | **Adobe Scan** · phone-native document scan (Microsoft Lens retired in 2025) | Fully free | [adobe.com/scan](https://www.adobe.com/acrobat/mobile/scanner-app.html) |
 | Passwords | **Bitwarden** | Fully free (premium optional) | [bitwarden.com](https://bitwarden.com) |
 | Launcher/search | **Microsoft PowerToys** | Fully free | [github.com/microsoft/PowerToys](https://github.com/microsoft/PowerToys) |
+| Printable templates | **FreeGraphPaper** — printable graph paper, coordinate planes, Cornell notes, music staff & handwriting paper PDFs | Fully free (no login) | [freegraphpaper.org](https://freegraphpaper.org/) |
 
 ## 🆓 Open-source alternatives — if your school isn't eligible for edu licenses
 
