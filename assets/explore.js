@@ -28,7 +28,7 @@
   const extIcon = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h7v7M13 3 7 9M5 5H3v8h8v-2"/></svg>';
 
   /* ---------------- boot ---------------- */
-  fetch("assets/data.json")
+  fetch("assets/data.json", { cache: "no-cache" })
     .then((r) => r.json())
     .then((data) => {
       state.data = data;

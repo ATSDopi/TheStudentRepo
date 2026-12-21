@@ -33,7 +33,7 @@
   document.querySelectorAll("[data-count]").forEach((el) => counterObs.observe(el));
 
   // ---- load data ----
-  fetch("assets/data.json")
+  fetch("assets/data.json", { cache: "no-cache" })
     .then((r) => r.json())
     .then((data) => {
       renderCategories(data);
