@@ -6,13 +6,13 @@
   {
    "id": "ai",
    "label": "AI & coding assistants",
-   "icon": "🤖",
+   "icon": "sparkles",
    "tagline": "Copilot, Cursor, free LLM tiers",
    "order": 1,
    "count": 31,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -82,7 +82,7 @@
       },
       {
        "name": "Notion AI",
-       "what": "-50% on the AI add-on (Plus plan already free)",
+       "what": "50% on the AI add-on (Plus plan already free)",
        "starred": false,
        "verify": "School email",
        "links": [
@@ -108,7 +108,7 @@
       },
       {
        "name": "Udio",
-       "what": "-50% for 6 months",
+       "what": "50% for 6 months",
        "starred": false,
        "verify": "SheerID",
        "links": [
@@ -160,7 +160,7 @@
       },
       {
        "name": "QuillBot Premium",
-       "what": "-25% on annual",
+       "what": "25% on annual",
        "starred": false,
        "verify": "SheerID",
        "links": [
@@ -188,7 +188,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — no student status needed",
+     "title": "Free for everyone — no student status needed",
      "kind": "free",
      "offers": [
       {
@@ -473,7 +473,7 @@
   {
    "id": "github-pack",
    "label": "GitHub Student Developer Pack",
-   "icon": "🐙",
+   "icon": "package",
    "tagline": "70+ tools with one signup",
    "order": 2,
    "count": 83,
@@ -1057,7 +1057,7 @@
       },
       {
        "name": "ToDiagram Pro",
-       "what": "JSON/YAML/CSV → diagrams",
+       "what": "JSON/YAML/CSV diagrams",
        "starred": false,
        "links": [
         {
@@ -1528,13 +1528,13 @@
   {
    "id": "dev",
    "label": "Dev tools, cloud & free tiers",
-   "icon": "☁️",
+   "icon": "cloud",
    "tagline": "Cloud credits, hosting at $0",
    "order": 3,
    "count": 64,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -1578,7 +1578,7 @@
       },
       {
        "name": "AWS Educate",
-       "what": "Free training/labs (⚠️ no cloud credits since 2023)",
+       "what": "Free training/labs ( no cloud credits since 2023)",
        "starred": false,
        "verify": "Email + student status",
        "links": [
@@ -1591,7 +1591,7 @@
       },
       {
        "name": "NordVPN / Surfshark / NordPass",
-       "what": "-75 to -80%",
+       "what": "75 to -80%",
        "starred": false,
        "verify": "Student Beans",
        "links": [
@@ -1608,7 +1608,7 @@
       },
       {
        "name": "Malwarebytes",
-       "what": "-50% on Standard/Plus (2 devices)",
+       "what": "50% on Standard/Plus (2 devices)",
        "starred": false,
        "verify": "Proxi.ID",
        "links": [
@@ -1714,7 +1714,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — no student status needed",
+     "title": "Free for everyone — no student status needed",
      "kind": "free",
      "offers": [
       {
@@ -1777,7 +1777,7 @@
      "subsections": {}
     },
     {
-     "title": "🧑‍💻 Free tiers for devs — host a full project at $0",
+     "title": "‍ Free tiers for devs — host a full project at $0",
      "kind": "free",
      "offers": [
       {
@@ -1979,7 +1979,7 @@
       },
       {
        "name": "Error tracking",
-       "what": "Sentry dev tier (Pack gives more → [github-pack.md](github-pack.md))",
+       "what": "Sentry dev tier (Pack gives more [github-pack.md](github-pack.md))",
        "starred": false,
        "verify": "5K errors/mo",
        "links": [
@@ -2005,7 +2005,7 @@
       },
       {
        "name": "Password manager",
-       "what": "⭐ Bitwarden",
+       "what": "Bitwarden",
        "starred": false,
        "verify": "Fully free (premium optional)",
        "links": [
@@ -2048,7 +2048,7 @@
       },
       {
        "name": "Editor",
-       "what": "⭐ VS Code",
+       "what": "VS Code",
        "starred": false,
        "verify": "Fully free",
        "links": [
@@ -2167,7 +2167,7 @@
       },
       {
        "name": "ML notebooks",
-       "what": "⭐ Kaggle · Google Colab · SageMaker Studio Lab",
+       "what": "Kaggle · Google Colab · SageMaker Studio Lab",
        "starred": false,
        "verify": "Free datasets & competitions · free GPU/TPU tier · free GPU notebooks, no AWS account",
        "links": [
@@ -2568,13 +2568,13 @@
   {
    "id": "design",
    "label": "Design, 3D, gamedev & audio",
-   "icon": "🎨",
+   "icon": "palette",
    "tagline": "Figma, Autodesk, music software",
    "order": 4,
    "count": 100,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -2646,7 +2646,7 @@
        "name": "Tableau Public Edition",
        "what": "Free (dataviz)",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "tableau.com/academic/students",
@@ -2865,7 +2865,7 @@
       },
       {
        "name": "Ableton Live",
-       "what": "-50% on Intro/Standard/Suite (students 18+ & teachers)",
+       "what": "50% on Intro/Standard/Suite (students 18+ & teachers)",
        "starred": true,
        "verify": "ID or enrollment proof",
        "links": [
@@ -2891,7 +2891,7 @@
       },
       {
        "name": "iZotope",
-       "what": "-50% on plugins (Ozone, RX…) for students/faculty",
+       "what": "50% on plugins (Ozone, RX…) for students/faculty",
        "starred": false,
        "verify": "Student verification",
        "links": [
@@ -2904,7 +2904,7 @@
       },
       {
        "name": "FabFilter",
-       "what": "-50% educational on the whole range",
+       "what": "50% educational on the whole range",
        "starred": false,
        "verify": "Enrollment proof (1 yr, renewable)",
        "links": [
@@ -3001,7 +3001,7 @@
       },
       {
        "name": "Mathpix",
-       "what": "Scan math/PDF → LaTeX; student discount",
+       "what": "Scan math/PDF LaTeX; student discount",
        "starred": false,
        "verify": "School email",
        "links": [
@@ -3027,7 +3027,7 @@
       },
       {
        "name": "Liite for Education",
-       "what": "-60% on yearly Pro ($28.80/yr instead of $72) and Business ($57.60/yr instead of $144): portfolio, link-in-bio, class or club site. Students and educators",
+       "what": "60% on yearly Pro ($28.80/yr instead of $72) and Business ($57.60/yr instead of $144): portfolio, link-in-bio, class or club site. Students and educators",
        "starred": false,
        "verify": "School email",
        "links": [
@@ -3055,7 +3055,7 @@
        "name": "Reaper",
        "what": "$60 discounted license for personal/education use",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "reaper.fm",
@@ -3079,7 +3079,7 @@
       },
       {
        "name": "Envato Elements Student",
-       "what": "-30% on Core plan (unlimited asset downloads)",
+       "what": "30% on Core plan (unlimited asset downloads)",
        "starred": false,
        "verify": "Edu email (18+)",
        "links": [
@@ -3105,7 +3105,7 @@
       },
       {
        "name": "Sketchfab Pro",
-       "what": "-45% for students (~$99/yr)",
+       "what": "45% for students (~$99/yr)",
        "starred": false,
        "verify": "School email",
        "links": [
@@ -3144,7 +3144,7 @@
       },
       {
        "name": "Squarespace",
-       "what": "-50% on first annual plan",
+       "what": "50% on first annual plan",
        "starred": false,
        "verify": "Student Beans / school email",
        "links": [
@@ -3404,7 +3404,7 @@
       },
       {
        "name": "CLO 3D",
-       "what": "-50% Individual plan for 4 yrs (+1 alumni yr) — fashion design",
+       "what": "50% Individual plan for 4 yrs (+1 alumni yr) — fashion design",
        "starred": false,
        "verify": "School email at checkout",
        "links": [
@@ -3419,7 +3419,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — no student status needed",
+     "title": "Free for everyone — no student status needed",
      "kind": "free",
      "offers": [
       {
@@ -3489,7 +3489,7 @@
       },
       {
        "name": "Canva free tier",
-       "what": "Design tool (⚠️ Canva *Education* is K-12 only)",
+       "what": "Design tool ( Canva *Education* is K-12 only)",
        "starred": false,
        "verify": "Free tier limits",
        "links": [
@@ -3954,13 +3954,13 @@
   {
    "id": "learning",
    "label": "Learning, courses & textbooks",
-   "icon": "📖",
+   "icon": "book-open",
    "tagline": "Free courses & certificates",
    "order": 5,
    "count": 108,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -3996,7 +3996,7 @@
       },
       {
        "name": "CompTIA Academic Store",
-       "what": "-35 to -55% on exam vouchers & training (A+, Network+, Security+…)",
+       "what": "35 to -55% on exam vouchers & training (A+, Network+, Security+…)",
        "starred": false,
        "verify": "Student status at checkout",
        "links": [
@@ -4054,7 +4054,7 @@
       },
       {
        "name": "Perlego",
-       "what": "-25% ×4 months on the e-textbook subscription",
+       "what": "25% ×4 months on the e-textbook subscription",
        "starred": false,
        "verify": "UNiDAYS",
        "links": [
@@ -4093,7 +4093,7 @@
       },
       {
        "name": "DataCamp Premium Student",
-       "what": "-50%/yr (~$164) or -30%/mo — 810+ data/AI courses",
+       "what": "50%/yr (~$164) or -30%/mo — 810+ data/AI courses",
        "starred": false,
        "verify": "Student status",
        "links": [
@@ -4186,7 +4186,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — learning platforms",
+     "title": "Free for everyone — learning platforms",
      "kind": "free",
      "offers": [
       {
@@ -4199,7 +4199,7 @@
        "name": "freeCodeCamp",
        "what": "Full dev curricula (JS, Python, data, ML…)",
        "starred": true,
-       "verify": "✅ Free verified certs",
+       "verify": "Free verified certs",
        "links": [
         {
          "label": "freecodecamp.org",
@@ -4212,7 +4212,7 @@
        "name": "The Odin Project",
        "what": "Full-stack web dev path",
        "starred": true,
-       "verify": "— (portfolio instead)",
+       "verify": "(portfolio instead)",
        "links": [
         {
          "label": "theodinproject.com",
@@ -4238,7 +4238,7 @@
        "name": "MIT OpenCourseWare",
        "what": "Full MIT courses, materials only",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "ocw.mit.edu",
@@ -4251,7 +4251,7 @@
        "name": "Missing Semester (MIT)",
        "what": "The tools course CS degrees skip (shell, git, vim…)",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "missing.csail.mit.edu",
@@ -4264,7 +4264,7 @@
        "name": "fullstackopen (Helsinki)",
        "what": "Modern full-stack course",
        "starred": false,
-       "verify": "✅ Free cert",
+       "verify": "Free cert",
        "links": [
         {
          "label": "fullstackopen.com",
@@ -4277,7 +4277,7 @@
        "name": "Khan Academy",
        "what": "Math, science, econ — all levels",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "khanacademy.org",
@@ -4290,7 +4290,7 @@
        "name": "Coursera",
        "what": "University courses — audit most courses free",
        "starred": false,
-       "verify": "💡 Financial aid = free cert on most courses",
+       "verify": "Financial aid = free cert on most courses",
        "links": [
         {
          "label": "coursera.org",
@@ -4316,7 +4316,7 @@
        "name": "OpenLearn (Open University)",
        "what": "Free courses",
        "starred": false,
-       "verify": "✅ Free statements/badges",
+       "verify": "Free statements/badges",
        "links": [
         {
          "label": "open.edu/openlearn",
@@ -4329,7 +4329,7 @@
        "name": "Saylor Academy",
        "what": "Free college-level courses",
        "starred": false,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "saylor.org",
@@ -4342,7 +4342,7 @@
        "name": "fast.ai",
        "what": "Practical deep learning courses",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "fast.ai",
@@ -4355,7 +4355,7 @@
        "name": "DeepLearning.AI short courses",
        "what": "Free short courses on LLMs, RAG, agents…",
        "starred": false,
-       "verify": "✅ Free completion certs",
+       "verify": "Free completion certs",
        "links": [
         {
          "label": "deeplearning.ai",
@@ -4368,7 +4368,7 @@
        "name": "roadmap.sh",
        "what": "Community roadmaps (frontend, backend, DevOps…)",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "roadmap.sh",
@@ -4381,7 +4381,7 @@
        "name": "Exercism",
        "what": "Coding practice in 70+ languages + free mentoring",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "exercism.org",
@@ -4394,7 +4394,7 @@
        "name": "Codewars",
        "what": "Coding challenges ranked by difficulty",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "codewars.com",
@@ -4407,7 +4407,7 @@
        "name": "Build Your Own X / free-for.dev",
        "what": "Recreate Redis/Docker/Git from scratch · the master list of dev freebies",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "build-your-own-x",
@@ -4424,7 +4424,7 @@
        "name": "Refactoring.Guru",
        "what": "Free design patterns & architecture guides",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "refactoring.guru",
@@ -4450,7 +4450,7 @@
        "name": "Hugging Face Learn",
        "what": "Free NLP/agents/audio courses + cert",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "hf.co/learn",
@@ -4463,7 +4463,7 @@
        "name": "SQLBolt / Mode SQL",
        "what": "Interactive SQL tutorials",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "sqlbolt.com",
@@ -4476,7 +4476,7 @@
        "name": "MDN Web Docs / web.dev",
        "what": "The web platform references",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "developer.mozilla.org",
@@ -4506,7 +4506,7 @@
        "name": "Microsoft Learn",
        "what": "Free MS/Azure training paths",
        "starred": false,
-       "verify": "✅ Free fundamentals certs during exam events",
+       "verify": "Free fundamentals certs during exam events",
        "links": [
         {
          "label": "learn.microsoft.com",
@@ -4532,7 +4532,7 @@
        "name": "Cisco NetAcad / Skills for All",
        "what": "Free networking/cyber courses + labs",
        "starred": false,
-       "verify": "✅ Free badges",
+       "verify": "Free badges",
        "links": [
         {
          "label": "netacad.com",
@@ -4549,7 +4549,7 @@
        "name": "Oracle Foundations certs",
        "what": "OCI Foundations/AI Foundations/Data Platform — course + exam fully free (unlimited attempts)",
        "starred": true,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "oracle.com/education",
@@ -4562,7 +4562,7 @@
        "name": "AWS Educate",
        "what": "Free hands-on cloud labs & courses — no credit card needed",
        "starred": false,
-       "verify": "✅ Free badges",
+       "verify": "Free badges",
        "links": [
         {
          "label": "aws.amazon.com/education",
@@ -4575,7 +4575,7 @@
        "name": "IBM SkillsBuild",
        "what": "Free AI/cyber/data courses + digital credentials",
        "starred": false,
-       "verify": "✅ Free creds",
+       "verify": "Free creds",
        "links": [
         {
          "label": "skillsbuild.org",
@@ -4614,7 +4614,7 @@
        "name": "MongoDB University / Databricks Academy",
        "what": "Full database & data-engineering courses",
        "starred": false,
-       "verify": "✅ Free courses (MongoDB cert free via Pack)",
+       "verify": "Free courses (MongoDB cert free via Pack)",
        "links": [
         {
          "label": "university.mongodb.com",
@@ -4644,7 +4644,7 @@
        "name": "GitHub Skills",
        "what": "Interactive git/GitHub courses",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "skills.github.com",
@@ -4657,7 +4657,7 @@
        "name": "Class Central",
        "what": "Search engine for free online courses",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "classcentral.com",
@@ -4683,7 +4683,7 @@
        "name": "SWAYAM / NPTEL",
        "what": "India's official free MOOCs (IIT professors; cheap optional exams for credit)",
        "starred": false,
-       "verify": "✅ Free courses",
+       "verify": "Free courses",
        "links": [
         {
          "label": "swayam.gov.in",
@@ -4700,7 +4700,7 @@
        "name": "Vendor academies",
        "what": "Cisco Networking Academy (incl. Packet Tracer) · Fortinet Training Institute (free NSE/FCF certs) · Red Hat Academy — free IT courses & cert tracks",
        "starred": false,
-       "verify": "✅ Free courses/certs",
+       "verify": "Free courses/certs",
        "links": [
         {
          "label": "netacad.com",
@@ -4721,7 +4721,7 @@
        "name": "Kaggle Learn",
        "what": "Micro-courses (Python, ML, SQL, deep learning)",
        "starred": false,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "kaggle.com/learn",
@@ -4734,7 +4734,7 @@
        "name": "CodinGame / CheckiO",
        "what": "Learn to code through games",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "codingame.com",
@@ -4751,7 +4751,7 @@
        "name": "DrivenData / Zindi",
        "what": "Data-science competitions for social good",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "drivendata.org",
@@ -4768,7 +4768,7 @@
        "name": "HubSpot Academy",
        "what": "Marketing, sales & CS certifications",
        "starred": false,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "academy.hubspot.com",
@@ -4781,7 +4781,7 @@
        "name": "Semrush Academy",
        "what": "SEO & digital marketing courses",
        "starred": false,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "semrush.com/academy",
@@ -4820,7 +4820,7 @@
        "name": "UiPath Academy",
        "what": "RPA/automation training",
        "starred": false,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "academy.uipath.com",
@@ -4833,7 +4833,7 @@
        "name": "ServiceNow RiseUp",
        "what": "Free platform training + career paths",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "nowlearning.servicenow.com",
@@ -4846,7 +4846,7 @@
        "name": "Fortinet Training Institute",
        "what": "Security fundamentals certifications",
        "starred": false,
-       "verify": "✅ Free certs",
+       "verify": "Free certs",
        "links": [
         {
          "label": "fortinet.com/training",
@@ -4859,7 +4859,7 @@
        "name": "PortSwigger Web Security Academy",
        "what": "The reference free web-security course + labs",
        "starred": true,
-       "verify": "✅ Free (by the Burp Suite team)",
+       "verify": "Free (by the Burp Suite team)",
        "links": [
         {
          "label": "portswigger.net/web-security",
@@ -4872,7 +4872,7 @@
        "name": "picoCTF / Hacker101 / OverTheWire",
        "what": "Free CTF & hacking challenges",
        "starred": true,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "picoctf.org",
@@ -4893,7 +4893,7 @@
        "name": "pwn.college",
        "what": "Free systems-security course (ASU)",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "pwn.college",
@@ -4962,7 +4962,7 @@
        "name": "AttackIQ Academy",
        "what": "Threat-informed defense courses",
        "starred": false,
-       "verify": "✅ Free",
+       "verify": "Free",
        "links": [
         {
          "label": "academy.attackiq.com",
@@ -4975,7 +4975,7 @@
        "name": "Splunk free courses",
        "what": "Free Splunk fundamentals",
        "starred": false,
-       "verify": "✅ Free",
+       "verify": "Free",
        "links": [
         {
          "label": "splunk.com/training",
@@ -5035,7 +5035,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — textbooks & academic tools",
+     "title": "Free for everyone — textbooks & academic tools",
      "kind": "free",
      "offers": [
       {
@@ -5235,7 +5235,7 @@
       },
       {
        "name": "Unpaywall",
-       "what": "Browser ext. → finds the legal open-access version of paywalled papers",
+       "what": "Browser ext. finds the legal open-access version of paywalled papers",
        "starred": false,
        "verify": "Fully free",
        "links": [
@@ -5447,13 +5447,13 @@
   {
    "id": "career",
    "label": "Career & internships",
-   "icon": "💼",
+   "icon": "briefcase",
    "tagline": "CV builders, fellowships, jobs",
    "order": 6,
    "count": 57,
    "sections": [
     {
-     "title": "🎓 Student programs & paid fellowships — application required",
+     "title": "Student programs & paid fellowships — application required",
      "kind": "student",
      "offers": [
       {
@@ -5563,7 +5563,7 @@
        "name": "ErasmusIntern",
        "what": "Traineeship board across Europe (Erasmus+ grants)",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "erasmusintern.org",
@@ -5615,7 +5615,7 @@
        "name": "ICPC / Codeforces / Topcoder",
        "what": "Annual programming competitions (résumé gold)",
        "starred": false,
-       "verify": "—",
+       "verify": "",
        "links": [
         {
          "label": "icpc.global",
@@ -5666,7 +5666,7 @@
       },
       {
        "name": "ACM / IEEE student membership",
-       "what": "~$19-32/yr → full digital library + network",
+       "what": "~$19-32/yr full digital library + network",
        "starred": false,
        "verify": "Student status",
        "links": [
@@ -5724,7 +5724,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — CV & resume",
+     "title": "Free for everyone — CV & resume",
      "kind": "free",
      "offers": [
       {
@@ -5815,7 +5815,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — interview prep",
+     "title": "Free for everyone — interview prep",
      "kind": "free",
      "offers": [
       {
@@ -5865,7 +5865,7 @@
       },
       {
        "name": "Tech Interview Handbook",
-       "what": "Complete guide (resume → offer)",
+       "what": "Complete guide (resume offer)",
        "starred": false,
        "verify": "Fully free",
        "links": [
@@ -5977,7 +5977,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — job boards",
+     "title": "Free for everyone — job boards",
      "kind": "free",
      "offers": [
       {
@@ -6182,13 +6182,13 @@
   {
    "id": "productivity",
    "label": "Study tools & useful sites",
-   "icon": "🧠",
+   "icon": "brain",
    "tagline": "Anki, Obsidian, everyday tools",
    "order": 7,
    "count": 150,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -6297,7 +6297,7 @@
       },
       {
        "name": "Grammarly Pro",
-       "what": "-50%",
+       "what": "50%",
        "starred": false,
        "verify": "SheerID",
        "links": [
@@ -6414,7 +6414,7 @@
       },
       {
        "name": "Capacities Pro",
-       "what": "-40% annual (strict enrollment proof)",
+       "what": "40% annual (strict enrollment proof)",
        "starred": false,
        "verify": "Application form",
        "links": [
@@ -6492,7 +6492,7 @@
       },
       {
        "name": "ProWritingAid",
-       "what": "-20-25% on Premium",
+       "what": "20-25% on Premium",
        "starred": false,
        "verify": "Student App Centre / Student Beans",
        "links": [
@@ -6531,7 +6531,7 @@
       },
       {
        "name": "Obsidian Sync/Publish",
-       "what": "-40% on add-ons (app itself free)",
+       "what": "40% on add-ons (app itself free)",
        "starred": false,
        "verify": "School email via account",
        "links": [
@@ -6544,7 +6544,7 @@
       },
       {
        "name": "Evernote Advanced",
-       "what": "-50% first 12 months (code STUDENT50)",
+       "what": "50% first 12 months (code STUDENT50)",
        "starred": false,
        "verify": "Student status",
        "links": [
@@ -6557,7 +6557,7 @@
       },
       {
        "name": "Workona",
-       "what": "-50% on Pro (browser workspaces)",
+       "what": "50% on Pro (browser workspaces)",
        "starred": false,
        "verify": "Student status",
        "links": [
@@ -6596,7 +6596,7 @@
       },
       {
        "name": "TickTick Premium",
-       "what": "-25% for 1 year",
+       "what": "25% for 1 year",
        "starred": false,
        "verify": "Student status",
        "links": [
@@ -6609,7 +6609,7 @@
       },
       {
        "name": "Akiflow",
-       "what": "-40% on yearly Pro (time-blocking)",
+       "what": "40% on yearly Pro (time-blocking)",
        "starred": false,
        "verify": "University email",
        "links": [
@@ -6726,7 +6726,7 @@
       },
       {
        "name": "Readwise",
-       "what": "-50% all plans (highlights + Reader app)",
+       "what": "50% all plans (highlights + Reader app)",
        "starred": false,
        "verify": "Email hello@readwise.io + proof",
        "links": [
@@ -6752,7 +6752,7 @@
       },
       {
        "name": "RemNote Pro",
-       "what": "-25% education discount (notes + flashcards + PDF annotation)",
+       "what": "25% education discount (notes + flashcards + PDF annotation)",
        "starred": false,
        "verify": "Institution email (auto-detected)",
        "links": [
@@ -6767,7 +6767,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — study & productivity stack",
+     "title": "Free for everyone — study & productivity stack",
      "kind": "free",
      "offers": [
       {
@@ -7029,7 +7029,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Open-source alternatives — if your school isn't eligible for edu licenses",
+     "title": "Open-source alternatives — if your school isn't eligible for edu licenses",
      "kind": "free",
      "offers": [
       {
@@ -7835,7 +7835,7 @@
       },
       {
        "name": "ScreenToGif",
-       "what": "Record screen → GIF/video (Windows)",
+       "what": "Record screen GIF/video (Windows)",
        "starred": false,
        "verify": "Fully free",
        "links": [
@@ -8311,13 +8311,13 @@
   {
    "id": "entertainment",
    "label": "Streaming, media & gaming",
-   "icon": "📺",
+   "icon": "tv",
    "tagline": "Spotify, YouTube, free games",
    "order": 8,
    "count": 52,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -8484,7 +8484,7 @@
       },
       {
        "name": "Crunchyroll Student",
-       "what": "-25% on Mega/Ultimate Fan (US/UK/CA + select countries)",
+       "what": "25% on Mega/Ultimate Fan (US/UK/CA + select countries)",
        "starred": false,
        "verify": "Student Beans",
        "links": [
@@ -8497,7 +8497,7 @@
       },
       {
        "name": "Headspace Student",
-       "what": "-85% → ~$9.99/yr (US/UK/AU/CA/FR/DE/ES/PT, 18+)",
+       "what": "85% ~$9.99/yr (US/UK/AU/CA/FR/DE/ES/PT, 18+)",
        "starred": true,
        "verify": "SheerID",
        "links": [
@@ -8510,7 +8510,7 @@
       },
       {
        "name": "Strava",
-       "what": "-50% on annual subscription",
+       "what": "50% on annual subscription",
        "starred": false,
        "verify": "SheerID",
        "links": [
@@ -8976,13 +8976,13 @@
   {
    "id": "money",
    "label": "Money, banking & budgeting",
-   "icon": "💰",
+   "icon": "piggy-bank",
    "tagline": "No-fee accounts, budgeting",
    "order": 9,
    "count": 34,
    "sections": [
     {
-     "title": "🎓 Student offers — verification required",
+     "title": "Student offers — verification required",
      "kind": "student",
      "offers": [
       {
@@ -9114,7 +9114,7 @@
       },
       {
        "name": "Parallels Desktop",
-       "what": "-50% for students (Windows on Mac)",
+       "what": "50% for students (Windows on Mac)",
        "starred": false,
        "verify": "School email",
        "links": [
@@ -9127,7 +9127,7 @@
       },
       {
        "name": "Setapp",
-       "what": "-20% on Mac+iOS annual plan (270+ apps)",
+       "what": "20% on Mac+iOS annual plan (270+ apps)",
        "starred": false,
        "verify": "School email",
        "links": [
@@ -9165,7 +9165,7 @@
      "subsections": {}
     },
     {
-     "title": "🆓 Free for everyone — banking & money tools",
+     "title": "Free for everyone — banking & money tools",
      "kind": "free",
      "offers": [
       {
@@ -9393,7 +9393,7 @@
   {
    "id": "scholarships",
    "label": "Scholarships & grants",
-   "icon": "🎓",
+   "icon": "graduation-cap",
    "tagline": "Erasmus, Fulbright, DAAD",
    "order": 10,
    "count": 40,
@@ -9425,7 +9425,7 @@
        "name": "Fulbright",
        "what": "Study/research in the US",
        "starred": false,
-       "verify": "US ↔ world",
+       "verify": "US world",
        "links": [
         {
          "label": "fulbrightonline.org",
@@ -9911,7 +9911,7 @@
   {
    "id": "countries",
    "label": "Offers by country",
-   "icon": "🗺️",
+   "icon": "globe",
    "tagline": "Transport, banking, gov aid",
    "order": 11,
    "count": 812,
@@ -9954,7 +9954,7 @@
      "name": "Paris Musées",
      "what": "Permanent collections of 14 city museums free for everyone (Carnavalet, Petit Palais, Zadkine…)",
      "starred": false,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "parismusees.paris.fr",
@@ -9986,7 +9986,7 @@
      "name": "mes-aides.gouv.fr",
      "what": "Official simulator — checks every aid you qualify for (APL, grants, local aid…) in minutes",
      "starred": true,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "mes-aides.gouv.fr",
@@ -10278,7 +10278,7 @@
      "name": "STI/HIV screening",
      "what": "Free & anonymous at CeGIDD centers",
      "starred": false,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "sante.fr",
@@ -10343,7 +10343,7 @@
      "name": "OUIGO",
      "what": "Tickets from ~€10",
      "starred": false,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "ouigo.com",
@@ -10360,7 +10360,7 @@
     },
     {
      "name": "Regional TER youth fares",
-     "what": "-50% to free depending on region (Zou! Sud, BreizhGo, LiO…)",
+     "what": "50% to free depending on region (Zou! Sud, BreizhGo, LiO…)",
      "starred": false,
      "verify": "ID (age)"
     },
@@ -10482,7 +10482,7 @@
     },
     {
      "name": "Le Monde student",
-     "what": "-50% first year (€3.99/mo)",
+     "what": "50% first year (€3.99/mo)",
      "starred": false,
      "verify": "Student status",
      "links": [
@@ -10542,7 +10542,7 @@
      "name": "Low-cost mobile plans",
      "what": "B&You / RED / Sosh: 100+ GB from ~€9–12/mo, no commitment",
      "starred": false,
-     "verify": "—"
+     "verify": ""
     },
     {
      "name": "Student housing insurance",
@@ -10620,7 +10620,7 @@
      "name": "IRS Free File",
      "what": "File federal taxes free (income < ~$84k)",
      "starred": false,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "irs.gov/filing/irs-free-file",
@@ -10937,7 +10937,7 @@
     },
     {
      "name": "Logitech student",
-     "what": "-20% on peripherals (US/CA)",
+     "what": "20% on peripherals (US/CA)",
      "starred": false,
      "verify": "SheerID",
      "links": [
@@ -11041,7 +11041,7 @@
     },
     {
      "name": "Crunchyroll Student",
-     "what": "-25% on Mega/Ultimate Fan (US/UK/CA + select countries)",
+     "what": "25% on Mega/Ultimate Fan (US/UK/CA + select countries)",
      "starred": false,
      "verify": "Student Beans",
      "links": [
@@ -11234,7 +11234,7 @@
     },
     {
      "name": "NBA League Pass student",
-     "what": "-40% monthly plan for 12 months",
+     "what": "40% monthly plan for 12 months",
      "starred": false,
      "verify": "UNiDAYS",
      "links": [
@@ -11273,7 +11273,7 @@
     },
     {
      "name": "Amtrak student",
-     "what": "-15% national (ages 17-24, book 1+ day ahead, code V814)",
+     "what": "15% national (ages 17-24, book 1+ day ahead, code V814)",
      "starred": false,
      "verify": "Student ID",
      "links": [
@@ -11549,7 +11549,7 @@
     },
     {
      "name": "Student Art Pass",
-     "what": "~£10/yr → free/discounted entry to 250+ museums",
+     "what": "~£10/yr free/discounted entry to 250+ museums",
      "starred": false,
      "verify": "Student status",
      "links": [
@@ -11805,7 +11805,7 @@
      "name": "ROM free nights",
      "what": "Royal Ontario Museum free third Tuesday evenings",
      "starred": false,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "rom.on.ca",
@@ -11894,9 +11894,9 @@
     },
     {
      "name": "Amazon Prime AU",
-     "what": "⚠️ No student tier in Australia — standard 30-day trial only",
+     "what": "No student tier in Australia — standard 30-day trial only",
      "starred": false,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "amazon.com.au/prime",
@@ -11977,7 +11977,7 @@
      "name": "SWAYAM / NPTEL",
      "what": "Free IIT/IISc courses — free certs on exam",
      "starred": true,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "swayam.gov.in",
@@ -12439,7 +12439,7 @@
     },
     {
      "name": "Young Adult Leap (19-25)",
-     "what": "-50% transit fares even without student status",
+     "what": "50% transit fares even without student status",
      "starred": false,
      "verify": "Age",
      "links": [
@@ -12595,7 +12595,7 @@
     },
     {
      "name": "🇳🇴 Student transit discounts",
-     "what": "-40%+ on local transit with semester card",
+     "what": "40%+ on local transit with semester card",
      "starred": false,
      "verify": "Student ID"
     },
@@ -13068,7 +13068,7 @@
     },
     {
      "name": "Müzekart",
-     "what": "~₺60-100/yr → free entry to 300+ state museums",
+     "what": "~₺60-100/yr free entry to 300+ state museums",
      "starred": false,
      "verify": "Card purchase",
      "links": [
@@ -13222,7 +13222,7 @@
    "offers": [
     {
      "name": "Halbtax / GA youth",
-     "what": "Half-fare card (~CHF 185/yr) → -50% on all SBB; youth fares under-25",
+     "what": "Half-fare card (~CHF 185/yr) -50% on all SBB; youth fares under-25",
      "starred": true,
      "verify": "Age/card",
      "links": [
@@ -13493,7 +13493,7 @@
    "offers": [
     {
      "name": "Student concession card",
-     "what": "-50% on Rapid KL, KTM, MRT transit",
+     "what": "50% on Rapid KL, KTM, MRT transit",
      "starred": true,
      "verify": "Student status",
      "links": [
@@ -13840,7 +13840,7 @@
      "name": "Free public transport",
      "what": "ALL trains, buses, tram free nationwide (2nd class) — no status needed",
      "starred": true,
-     "verify": "—",
+     "verify": "",
      "links": [
       {
        "label": "mobiliteit.lu",
@@ -13909,7 +13909,7 @@
     },
     {
      "name": "Student rail/bus fares",
-     "what": "ISIC card → discounted intercity travel",
+     "what": "ISIC card discounted intercity travel",
      "starred": false,
      "verify": "ISIC/student ID",
      "links": [
@@ -13998,7 +13998,7 @@
    "offers": [
     {
      "name": "Nol Student Card (Dubai)",
-     "what": "-50% on metro, tram, bus, water bus",
+     "what": "50% on metro, tram, bus, water bus",
      "starred": true,
      "verify": "Student ID + application",
      "links": [
@@ -14100,7 +14100,7 @@
    "offers": [
     {
      "name": "Rav Kav student profile",
-     "what": "-50% on bus & train fares nationwide",
+     "what": "50% on bus & train fares nationwide",
      "starred": true,
      "verify": "Student status",
      "links": [
@@ -14369,7 +14369,7 @@
    "offers": [
     {
      "name": "Cairo Metro student pass",
-     "what": "-50% on student subscriptions",
+     "what": "50% on student subscriptions",
      "starred": true,
      "verify": "Student ID",
      "links": [
@@ -18929,7 +18929,7 @@
    "offers": [
     {
      "name": "Qatar Airways Student Club",
-     "what": "10% → 15% → 20% off (escalating), +1 bag, 2 free date changes, companion fares",
+     "what": "10% 15% 20% off (escalating), +1 bag, 2 free date changes, companion fares",
      "starred": true,
      "verify": "SheerID (18-30, ≤4 yrs enrolled)",
      "links": [

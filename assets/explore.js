@@ -40,7 +40,7 @@
       toTopInit();
     })
     .catch((err) => {
-      stream.innerHTML = '<div class="empty"><div class="big">⚠️</div><p>Could not load the offers data. Open the list <a style="color:var(--accent-text)" href="https://github.com/ATSDopi/TheStudentRepo">on GitHub</a>.</p></div>';
+      stream.innerHTML = '<div class="empty"><div class="big"></div><p>Could not load the offers data. Open the list <a style="color:var(--accent-text)" href="https://github.com/ATSDopi/TheStudentRepo">on GitHub</a>.</p></div>';
       console.error(err);
     });
 
@@ -51,7 +51,7 @@
       .map(
         (c) => `
       <a class="side-link" href="#${c.id}" data-cat="${c.id}">
-        <span class="si" aria-hidden="true">${c.icon}</span>
+        <span class="si" aria-hidden="true">${window.TSR_ICON(c.icon, 15)}</span>
         <span>${esc(shortLabel(c.label))}</span>
         <span class="cn">${c.count}</span>
       </a>`
@@ -85,7 +85,7 @@
     const strip = document.getElementById("cat-strip");
     if (strip) {
       strip.innerHTML = cats
-        .map((c) => `<a class="chip" href="#${c.id}" style="text-decoration:none">${c.icon} ${esc(shortLabel(c.label))}</a>`)
+        .map((c) => `<a class="chip chip-ic" href="#${c.id}">${window.TSR_ICON(c.icon, 13)}<span>${esc(shortLabel(c.label))}</span></a>`)
         .join("");
     }
   }
@@ -124,7 +124,7 @@
       html += `
         <section class="cat-banner" id="${c.id}">
           <div class="cb-in">
-            <span class="bic" aria-hidden="true">${c.icon}</span>
+            <span class="bic" aria-hidden="true">${window.TSR_ICON(c.icon, 24)}</span>
             <h2>${esc(c.label)}</h2>
             <span class="bn">${c.count} offers</span>
           </div>
@@ -134,7 +134,7 @@
     });
 
     if (!totalShown) {
-      html = `<div class="empty"><div class="big">🔍</div><p>No offers match “${esc(state.query)}”. Try another term or clear the filters.</p></div>`;
+      html = `<div class="empty"><div class="big">${window.TSR_ICON("search", 32)}</div><p>No offers match “${esc(state.query)}”. Try another term or clear the filters.</p></div>`;
     }
 
     stream.innerHTML = html;
@@ -156,7 +156,7 @@
     const isFreeKind = kindHint === "free" || /fully free/i.test(verify);
     const tagClass = isFreeKind ? "free" : "student";
     const tagText = verify ? esc(verify.length > 42 ? verify.slice(0, 42) + "…" : verify) : (isFreeKind ? "Free" : "Student");
-    const star = o.starred ? '<span class="star" title="Top value">★</span>' : "";
+    const star = o.starred ? '<span class="star" title="Top value">' + window.TSR_ICON("star", 13, "star-fill") + "</span>" : "";
     const link = o.url
       ? `<a class="lk" href="${esc(o.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(o.name)}">Open ${extIcon}</a>`
       : "";
@@ -211,7 +211,7 @@
     const header = `
       <section class="cat-banner" id="countries">
         <div class="cb-in">
-          <span class="bic" aria-hidden="true">${c.icon}</span>
+          <span class="bic" aria-hidden="true">${window.TSR_ICON(c.icon, 24)}</span>
           <h2>${esc(c.label)}</h2>
           <span class="bn">${countries.length} countries</span>
         </div>
@@ -234,7 +234,6 @@
       out += `
         <div class="cat-banner" id="country-${i}" style="margin-top:34px">
           <div class="cb-in">
-            <span class="bic" aria-hidden="true">${country.flag || "🏳️"}</span>
             <h2 style="font-size:21px">${esc(country.name)}</h2>
             <span class="bn">${matching.length} offers</span>
           </div>

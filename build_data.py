@@ -21,17 +21,17 @@ OUT = REPO / "assets" / "data.json"
 # force_kind overrides section detection: the whole GitHub Pack requires student
 # verification, and scholarships are inherently student-only.
 CATEGORIES = {
-    "ai.md":            ("ai",            "AI & coding assistants",       "🤖", "Copilot, Cursor, free LLM tiers", 1, None),
-    "github-pack.md":   ("github-pack",   "GitHub Student Developer Pack","🐙", "70+ tools with one signup", 2, "student"),
-    "dev.md":           ("dev",           "Dev tools, cloud & free tiers","☁️", "Cloud credits, hosting at $0", 3, None),
-    "design.md":        ("design",        "Design, 3D, gamedev & audio",  "🎨", "Figma, Autodesk, music software", 4, None),
-    "learning.md":      ("learning",      "Learning, courses & textbooks","📖", "Free courses & certificates", 5, None),
-    "career.md":        ("career",        "Career & internships",         "💼", "CV builders, fellowships, jobs", 6, None),
-    "productivity.md":  ("productivity",  "Study tools & useful sites",   "🧠", "Anki, Obsidian, everyday tools", 7, None),
-    "entertainment.md": ("entertainment", "Streaming, media & gaming",    "📺", "Spotify, YouTube, free games", 8, None),
-    "money.md":         ("money",         "Money, banking & budgeting",   "💰", "No-fee accounts, budgeting", 9, None),
-    "scholarships.md":  ("scholarships",  "Scholarships & grants",        "🎓", "Erasmus, Fulbright, DAAD", 10, "student"),
-    "countries.md":     ("countries",     "Offers by country",            "🗺️", "Transport, banking, gov aid", 11, None),
+    "ai.md":            ("ai",            "AI & coding assistants",       "sparkles", "Copilot, Cursor, free LLM tiers", 1, None),
+    "github-pack.md":   ("github-pack",   "GitHub Student Developer Pack","package", "70+ tools with one signup", 2, "student"),
+    "dev.md":           ("dev",           "Dev tools, cloud & free tiers","cloud", "Cloud credits, hosting at $0", 3, None),
+    "design.md":        ("design",        "Design, 3D, gamedev & audio",  "palette", "Figma, Autodesk, music software", 4, None),
+    "learning.md":      ("learning",      "Learning, courses & textbooks","book-open", "Free courses & certificates", 5, None),
+    "career.md":        ("career",        "Career & internships",         "briefcase", "CV builders, fellowships, jobs", 6, None),
+    "productivity.md":  ("productivity",  "Study tools & useful sites",   "brain", "Anki, Obsidian, everyday tools", 7, None),
+    "entertainment.md": ("entertainment", "Streaming, media & gaming",    "tv", "Spotify, YouTube, free games", 8, None),
+    "money.md":         ("money",         "Money, banking & budgeting",   "piggy-bank", "No-fee accounts, budgeting", 9, None),
+    "scholarships.md":  ("scholarships",  "Scholarships & grants",        "graduation-cap", "Erasmus, Fulbright, DAAD", 10, "student"),
+    "countries.md":     ("countries",     "Offers by country",            "globe", "Transport, banking, gov aid", 11, None),
 }
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
@@ -39,10 +39,23 @@ BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 STAR_RE = re.compile(r"^⭐\s*")
 
 
+EMOJI_RE = re.compile(
+    r"[\U0001F000-\U0001FAFF☀-➿\U0001F1E6-\U0001F1FF←-⇿⬀-⯿\uFE0F]"
+)
+
+
 def strip_md(text: str) -> str:
-    """Remove markdown formatting, keep readable text."""
+    """Remove markdown formatting and emojis, keep readable text.
+
+    The site UI is emoji-free by design (icons are SVG); emojis stay in the
+    markdown source for GitHub rendering but never leak into the JSON.
+    """
     text = LINK_RE.sub(lambda m: m.group(1), text)
     text = BOLD_RE.sub(r"\1", text)
+    text = EMOJI_RE.sub("", text)
+    # tidy up artifacts: double spaces, leading punctuation junk
+    text = re.sub(r"\s{2,}", " ", text)
+    text = re.sub(r"^[\s\-–—·,]+", "", text)
     return text.strip()
 
 
@@ -115,15 +128,16 @@ def parse_category_file(path: Path):
     for line in lines:
         h = re.match(r"^(#{2,4})\s+(.*)", line)
         if h:
-            title = strip_md(h.group(2))
+            raw_title = h.group(2)
+            title = strip_md(raw_title)
             lvl = len(h.group(1))
             if lvl == 2:
                 kind = "free"
-                if "🎓" in title or "Student offers" in title or "verification required" in title:
+                if "🎓" in raw_title or "Student offers" in title or "verification required" in title:
                     kind = "student"
-                elif "🆓" in title or "Free for everyone" in title or "no student status" in title:
+                elif "🆓" in raw_title or "Free for everyone" in title or "no student status" in title:
                     kind = "free"
-                elif "⚠️" in title or "Watch out" in title:
+                elif "⚠️" in raw_title or "Watch out" in title:
                     cur_section = None
                     cur_subsection = None
                     continue

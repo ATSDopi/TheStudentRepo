@@ -56,7 +56,7 @@
       .map(
         (c) => `
       <a class="cat-card" href="explore.html#${c.id}">
-        <span class="ic" aria-hidden="true">${c.icon}</span>
+        <span class="ic" aria-hidden="true">${window.TSR_ICON(c.icon, 20)}</span>
         <h3>${esc(c.label)}</h3>
         <span class="tag">${esc(c.tagline)}</span>
         <span class="count">${c.count.toLocaleString("en-US")} offers</span>
