@@ -110,5 +110,6 @@
 | **Piskel / Lospec** | Free pixel-art editor + community resources | Fully free | [piskelapp.com](https://www.piskelapp.com) · [lospec.com](https://lospec.com) |
 | **Tiled / LDtk** | Free 2D map & level editors | Fully free | [mapeditor.org](https://www.mapeditor.org) · [ldtk.io](https://ldtk.io) |
 | **Ren'Py / Twine** | Free visual-novel & interactive-fiction engines | Fully free | [renpy.org](https://www.renpy.org) · [twinery.org](https://twinery.org) |
+| **SpokesX Video Tools** | 14 browser-local video & audio calculators (bitrate/BPP, ITU-R BS.1770-4 LUFS loudness, SRT/WebVTT caption pacing, 9:16/16:9 safe zones, VideoObject schema) | Fully free (no signup, no ads, 0 uploads; AI studio is paid) | [spokesx.com/tools](https://www.spokesx.com/tools) |
 
 > ⚠️ **Canva Education** is for primary/secondary schools only — university students should use Affinity (free) or Figma Education instead.
