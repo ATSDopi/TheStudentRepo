@@ -168,3 +168,4 @@ All fully free, no limits.
 | **Lecture transcription** | **Otter.ai** (300 min/mo) · **Whisper** (local, unlimited) — record & transcribe lectures | Free tier / fully free | [otter.ai](https://otter.ai) · [github.com/openai/whisper](https://github.com/openai/whisper) |
 | **YouTube lecture transcripts** | **GetYouTubeTranscript** — paste a YouTube link, get the timestamped transcript to read, search or download (TXT, SRT, Markdown) | Free tier (a few transcripts a day without an account) | [getyoutubetranscript.com](https://getyoutubetranscript.com) |
 | **2FA apps** | **Ente Auth** · **2FAS** · **Aegis** — free authenticators, better than Google Authenticator | Fully free | [ente.io/auth](https://ente.io/auth/) · [2fas.com](https://2fas.com) |
+| Campus toolbox (Chinese) | **NOVIP** — about 100 free browser tools for university students: study, documents, images and campus life (Chinese-language site) | Fully free, no signup | [novip.site](https://novip.site) |
