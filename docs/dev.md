@@ -13,7 +13,7 @@ Cloud credits, developer tools and **permanent free tiers** — the category whe
 | **AWS Student Rewards** | 12 mo Skill Builder + up to $30 credits + cert voucher | AWS Builder ID + student status | [builder.aws.com](https://builder.aws.com) |
 | **AWS Educate** | Free training/labs (⚠️ no cloud credits since 2023) | Email + student status | [aws.amazon.com/education/awseducate](https://aws.amazon.com/education/awseducate/) |
 | **NordVPN / Surfshark / NordPass** | -75 to -80% | Student Beans | [nordvpn.com](https://nordvpn.com/student-discount/) · [surfshark.com](https://surfshark.com/student-discount) |
-| **Malwarebytes** | **-50%** on Standard/Plus (2 devices) | Proxi.ID | [malwarebytes.com/student-discount](https://www.malwarebytes.com/student-discount) |
+| **Malwarebytes** | **-50%** on Standard/Plus (2 devices) | Proxi.ID | [malwarebytes.com/student](https://www.malwarebytes.com/student) |
 | **Norton 360** | Student deals ~-50-60% | Student Beans | [norton.com](https://www.norton.com) |
 | **TablePlus** | ~-50% for students (database GUI) — request via support | .edu email / student proof | [tableplus.com](https://tableplus.com) |
 | ⭐ **Azure Dev Tools for Teaching** | Windows 11 Education, Visual Studio Enterprise, SQL Server… free (STEM depts) | School email | [azureforeducation.microsoft.com](https://azureforeducation.microsoft.com) |
@@ -57,6 +57,7 @@ Cloud credits, developer tools and **permanent free tiers** — the category whe
 | Uptime / cron monitoring | **UptimeRobot** · **Healthchecks.io** · **12happy** | 50 monitors · 20 checks · 50 monitors (5-min checks, 1 status page, no card) | [uptimerobot.com](https://uptimerobot.com) · [healthchecks.io](https://healthchecks.io) · [12hpy.com](https://www.12hpy.com/pricing) |
 | Git sandboxes | **GitHub Codespaces** free hours · **Gitpod** free tier | 60 core-hrs/mo | [github.com/codespaces](https://github.com/features/codespaces) |
 | Docs & cheatsheets | **DevDocs** (offline API docs) · **tldr** · **Devhints** · **cheat.sh** · **explainshell** | Fully free | [devdocs.io](https://devdocs.io) · [tldr.sh](https://tldr.sh) · [cheat.sh](https://cheat.sh) |
+| Project ideas | **GitSteam** — Steam-style gallery to watch GitHub projects in action & save ideas for a first project | Free to browse | [gitsteam.51winwin.com](https://gitsteam.51winwin.com/en/) |
 | ML notebooks | ⭐ **Kaggle** · **Google Colab** · **SageMaker Studio Lab** | Free datasets & competitions · free GPU/TPU tier · free GPU notebooks, no AWS account | [kaggle.com](https://www.kaggle.com) · [colab.research.google.com](https://colab.research.google.com) · [studiolab.sagemaker.aws](https://studiolab.sagemaker.aws) |
 | ML app hosting | **Hugging Face Spaces** · **Streamlit Community Cloud** | Free public demos · free public apps | [huggingface.co/spaces](https://huggingface.co/spaces) · [share.streamlit.io](https://share.streamlit.io) |
 | Virtualization | **VMware Workstation/Fusion** · **VirtualBox** | Free for personal use since 2024 · fully free | [vmware.com](https://www.vmware.com/products/desktop-hypervisor) · [virtualbox.org](https://www.virtualbox.org) |

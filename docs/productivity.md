@@ -110,6 +110,7 @@ All fully free, no limits.
 | **Photopea** | Photoshop in the browser | Free w/ ads | [photopea.com](https://www.photopea.com) |
 | **TinyWow / iLovePDF** | PDF & file tools | Free w/ ads / limits | [tinywow.com](https://tinywow.com) · [ilovepdf.com](https://www.ilovepdf.com) |
 | **500Toolbox** | 518 free tools: PDF, image, converter, calculator and developer utilities, plus AI background remover and OCR | Free, no signup | [500toolbox.com](https://www.500toolbox.com/) |
+| **UtilNest** | Browser tools for PDFs, images & calculators — incl. photo/signature resizers at exact exam-form sizes (SSC/UPSC/NEET…) | Free, no signup | [utilnest.in](https://utilnest.in) |
 | **remove.bg** | Instant background removal | Free low-res only | [remove.bg](https://www.remove.bg) |
 | **Unsplash / Pexels / Pixabay** | Free stock photos & videos | Fully free | [unsplash.com](https://unsplash.com) · [pexels.com](https://www.pexels.com) · [pixabay.com](https://pixabay.com) |
 | **Google Fonts / Fontsource** | Free fonts | Fully free | [fonts.google.com](https://fonts.google.com) |

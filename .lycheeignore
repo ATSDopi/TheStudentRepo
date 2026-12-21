@@ -89,3 +89,25 @@ analog\.com
 # --- Recurring transient timeouts ---
 nextcloud\.com
 transitlink\.com\.sg
+
+# --- Anti-bot / CDN 202-503 false positives, verified working for users (Dec 2026) ---
+ieee\.org
+booking\.com
+uni\.lu
+moe\.gov\.sg
+amazon\.co\.uk/primestudent
+amazon\.com\.au/prime
+storyset\.com
+clo3d\.com
+lens\.org
+3ds\.com/edu
+uog\.edu\.gy
+leapcard\.ie
+mes\.gob\.cu
+moe\.gov\.sa
+commuterline\.id
+med\.gov\.cv
+udelar\.edu\.uy
+dges\.gov\.pt
+hec\.gov\.pk
+gov\.br/mec

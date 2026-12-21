@@ -12,7 +12,7 @@
 | **MongoDB certification** | Free cert exam ($150 value) | GitHub Pack | [mongodb.com/students](https://www.mongodb.com/students) |
 | **CompTIA Academic Store** | **-35 to -55%** on exam vouchers & training (A+, Network+, Security+…) | Student status at checkout | [comptia.org](https://www.comptia.org) |
 | **GitHub Foundations cert** | Free cert exam (~$99 value) | GitHub Pack | [education.github.com](https://education.github.com) |
-| **SOLIDWORKS CSWA/CSWP** | Free certification exams | School email | [solidworks.com](https://www.solidworks.com/product/students) |
+| **SOLIDWORKS CSWA/CSWP** | Free certification exams | School email | [edu.3ds.com/solidworks-education](https://edu.3ds.com/en/software/solidworks-education-edition) |
 | **Research software student pricing** | Stata, NVivo, MAXQDA, ATLAS.ti, GraphPad Prism — ~50% student licenses | Student status | vendor sites |
 | **JMP Student Edition** | **Free** statistical software (JMP Pro-based, 12-mo renewable) | Academic email | [jmp.com/student](https://www.jmp.com/en/academic/jmp-student-edition) |
 | **Perlego** | -25% ×4 months on the e-textbook subscription | UNiDAYS | [perlego.com](https://www.perlego.com) |
@@ -49,7 +49,8 @@ The **Free cert?** column tells you whether you can get a certificate without pa
 | **Exercism** | Coding practice in 70+ languages + free mentoring | — | [exercism.org](https://exercism.org) |
 | **Codewars** | Coding challenges ranked by difficulty | — | [codewars.com](https://www.codewars.com) |
 | **Build Your Own X / free-for.dev** | Recreate Redis/Docker/Git from scratch · the master list of dev freebies | — | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) · [free-for.dev](https://free-for.dev) |
-| **Refactoring.Guru / Patterns.dev** | Free design patterns & web architecture guides | — | [refactoring.guru](https://refactoring.guru) · [patterns.dev](https://www.patterns.dev) |
+| **Refactoring.Guru** | Free design patterns & architecture guides | — | [refactoring.guru](https://refactoring.guru) |
+| **JLPT Read** | Japanese study tools — furigana converter, kanji stroke-order, typing drills, printable worksheets + graded reading | Free (no login), optional paid story archive | [jlptread.com](https://jlptread.com) |
 | **Hugging Face Learn** | Free NLP/agents/audio courses + cert | — | [hf.co/learn](https://hf.co/learn) |
 | **SQLBolt / Mode SQL** | Interactive SQL tutorials | — | [sqlbolt.com](https://sqlbolt.com) |
 | **MDN Web Docs / web.dev** | The web platform references | — | [developer.mozilla.org](https://developer.mozilla.org) · [web.dev](https://web.dev) |

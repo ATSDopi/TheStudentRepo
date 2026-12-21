@@ -15,7 +15,7 @@
 | **Adobe Creative Cloud student** | ~-60-70% first year | SheerID / school email | [adobe.com](https://www.adobe.com/creativecloud/buy/students.html) |
 | ⭐ **Unity Student Plan** | Unity **Pro** free + Odin Inspector + Synty assets | SheerID (no longer via GitHub Pack) | [unity.com/products/unity-student](https://unity.com/products/unity-student) |
 | ⭐ **Autodesk Education** | AutoCAD, Fusion 360, Maya, Revit, 3ds Max, Inventor… free 1 yr renewable | SheerID | [autodesk.com/education](https://www.autodesk.com/education/edu-software/overview) |
-| **SOLIDWORKS for Students** | Design Standard free + CSWA/CSWP certs | School email | [solidworks.com/product/students](https://www.solidworks.com/product/students) |
+| **SOLIDWORKS for Students** | Design Standard free + CSWA/CSWP certs | School email | [edu.3ds.com/solidworks-education](https://edu.3ds.com/en/software/solidworks-education-edition) |
 | **Siemens student software** | **NX Student Edition**, **Solid Edge**, **Simcenter 3D** — all free (Windows, watermarked) | Free account registration | [siemens.com/student-software](https://www.siemens.com/en-us/company/academic-future-workforce/engineering-student-resources/engineering-student-software/) |
 | **Dassault/SIMULIA Learning Editions** | **Abaqus**, **CST Studio Suite**, **3DEXPERIENCE Engineer** — free learning versions (node limits, Windows) | Free download (SIMULIA community) | [3ds.com/students](https://www.3ds.com/edu/education/students) |
 | **NI LabVIEW Student** | 6-month free Student Edition (+ cheap student purchase options incl. Multisim) | Academic verification | [ni.com/labviewse](https://www.ni.com/en-us/shop/product/labview.html) |
