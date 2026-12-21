@@ -1,26 +1,29 @@
 <!--lint disable table-pipe-alignment table-cell-padding double-link no-emphasis-as-heading awesome-list-item-->
 <div align="center">
 
-<img src=".github/social-preview.png?v=2" alt="Student Offers — The Ultimate List" width="640">
+<a href="https://atsdopi.github.io/TheStudentRepo/">
+<img src=".github/social-preview.png?v=3" alt="TheStudentRepo — every student discount on the internet, in one list: 1,500+ verified offers, 141 countries, free and open source" width="640">
+</a>
 
-# 🎓 Student Offers — The Ultimate List
+# TheStudentRepo
 
 **Every student discount, credit, freebie and free tool — sorted by category and country, with the verification method for each offer.**
 
-![Offers](https://img.shields.io/badge/offers-1%2C300%2B-blue)
-![Total value](https://img.shields.io/badge/total%20value-%2445%2C000%2B-red)
-![Verified](https://img.shields.io/badge/checked-nov.%202026-green)
-![Scope](https://img.shields.io/badge/scope-international-orange)
-![Contributions](https://img.shields.io/badge/PRs-welcome-brightgreen)
-![Views](https://gitviews.com/repo/ATSDopi/TheStudentRepo.svg?base=1396&label=Views&style=flat&color=0e75b6)
+[![Offers](https://img.shields.io/badge/offers-1%2C500%2B-f2b83b)](https://atsdopi.github.io/TheStudentRepo/explore.html)
+[![Total value](https://img.shields.io/badge/claimable%20value-%2445%2C000%2B-f2b83b)](https://atsdopi.github.io/TheStudentRepo/)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Views](https://gitviews.com/repo/ATSDopi/TheStudentRepo.svg?base=1396&label=views&style=flat&color=6b6b72)
 
-*AI · Dev · Cloud · Learning · Design · Career · Streaming · Money · Scholarships · By country*
+### [→ Browse the interactive list — atsdopi.github.io/TheStudentRepo](https://atsdopi.github.io/TheStudentRepo/)
 
-### 🌐 **[Browse the interactive list → atsdopi.github.io/TheStudentRepo](https://atsdopi.github.io/TheStudentRepo/)** — searchable, filterable, by category & country
+Searchable and filterable — by category, by country, by verification type.
 
-**⭐ [Star the repo](https://github.com/ATSDopi/TheStudentRepo) — it helps other students find it.**
-[Share on X](https://twitter.com/intent/tweet?text=Every%20student%20discount%2C%20credit%20%26%20freebie%20%E2%80%94%20sorted%20by%20category%20and%20country%20%F0%9F%8E%93&url=https%3A%2F%2Fgithub.com%2FATSDopi%2FTheStudentRepo) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FATSDopi%2FTheStudentRepo) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2FATSDopi%2FTheStudentRepo&title=The%20ultimate%20student%20offers%20list%20%E2%80%94%20every%20discount%2C%20credit%20%26%20freebie%20by%20country) · [Discussions](https://github.com/ATSDopi/TheStudentRepo/discussions)
+**[Star the repo](https://github.com/ATSDopi/TheStudentRepo)** — it helps other students find it ·
+[Share on X](https://twitter.com/intent/tweet?text=Every%20student%20discount%2C%20credit%20%26%20freebie%20%E2%80%94%20sorted%20by%20category%20and%20country&url=https%3A%2F%2Fatsdopi.github.io%2FTheStudentRepo%2F) ·
+[Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fatsdopi.github.io%2FTheStudentRepo%2F) ·
+[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fatsdopi.github.io%2FTheStudentRepo%2F&title=Every%20student%20discount%20%E2%80%94%20sorted%20by%20category%20and%20country) ·
+[Discussions](https://github.com/ATSDopi/TheStudentRepo/discussions)
 
 </div>
 
