@@ -17,6 +17,8 @@
 
 *AI · Dev · Cloud · Learning · Design · Career · Streaming · Money · Scholarships · By country*
 
+### 🌐 **[Browse the interactive list → atsdopi.github.io/TheStudentRepo](https://atsdopi.github.io/TheStudentRepo/)** — searchable, filterable, by category & country
+
 **⭐ [Star the repo](https://github.com/ATSDopi/TheStudentRepo) — it helps other students find it.**
 [Share on X](https://twitter.com/intent/tweet?text=Every%20student%20discount%2C%20credit%20%26%20freebie%20%E2%80%94%20sorted%20by%20category%20and%20country%20%F0%9F%8E%93&url=https%3A%2F%2Fgithub.com%2FATSDopi%2FTheStudentRepo) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FATSDopi%2FTheStudentRepo) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2FATSDopi%2FTheStudentRepo&title=The%20ultimate%20student%20offers%20list%20%E2%80%94%20every%20discount%2C%20credit%20%26%20freebie%20by%20country) · [Discussions](https://github.com/ATSDopi/TheStudentRepo/discussions)
 

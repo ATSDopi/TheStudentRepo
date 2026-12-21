@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse all offers — TheStudentRepo</title>
+<meta name="description" content="Browse 1,500+ verified student discounts, cloud credits, free tools and scholarships — filter by category, country, and verification type.">
+<link rel="canonical" href="https://atsdopi.github.io/TheStudentRepo/explore.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Browse all student offers — TheStudentRepo">
+<meta property="og:description" content="1,500+ verified student discounts and free tools — filter by category, country, and verification type.">
+<meta property="og:url" content="https://atsdopi.github.io/TheStudentRepo/explore.html">
+<meta property="og:image" content="https://raw.githubusercontent.com/ATSDopi/TheStudentRepo/main/.github/social-preview.png">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23f2b83b'/><text x='50' y='72' font-size='62' text-anchor='middle'>🎓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Browse all student offers — TheStudentRepo",
+  "url": "https://atsdopi.github.io/TheStudentRepo/explore.html",
+  "description": "Searchable explorer of 1,500+ verified student discounts, cloud credits, free tools and scholarships, filterable by category, country and verification type.",
+  "isPartOf": { "@type": "WebSite", "name": "TheStudentRepo", "url": "https://atsdopi.github.io/TheStudentRepo/" },
+  "isAccessibleForFree": true
+}
+</script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="./">
+      <span class="dot">🎓</span>
+      <span>TheStudentRepo</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="nl" href="./#categories">Categories</a>
+      <a class="nl active" href="explore.html">Browse all</a>
+      <a class="star-btn" href="https://github.com/ATSDopi/TheStudentRepo" target="_blank" rel="noopener" aria-label="Star on GitHub">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+        Star
+      </a>
+    </nav>
+  </div>
+</header>
+
+<div class="explore-layout">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar" aria-label="Categories">
+    <div class="side-label">Categories</div>
+    <nav id="side-cats"></nav>
+    <div class="side-label" id="country-label" style="display:none">Countries</div>
+    <nav id="side-countries" class="side-sub"></nav>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <main class="explore-main" id="main">
+
+    <!-- toolbar -->
+    <div class="toolbar">
+      <div class="search-wrap">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="7" r="5.5"/><path d="m11 11 3.5 3.5"/></svg>
+        <input id="search" type="search" placeholder="Search 1,500+ offers — try “copilot”, “figma”, “france”…" aria-label="Search offers" autocomplete="off">
+      </div>
+      <div class="filter-chips" role="group" aria-label="Filters">
+        <button class="chip on" data-filter="all">All</button>
+        <button class="chip" data-filter="student">🎓 Student</button>
+        <button class="chip" data-filter="free">🆓 Free for all</button>
+        <button class="chip" data-filter="starred">⭐ Starred</button>
+      </div>
+    </div>
+
+    <!-- mobile category navigation (hidden on desktop) -->
+    <div class="cat-strip" id="cat-strip" aria-label="Categories"></div>
+
+    <div id="stream" aria-live="polite"></div>
+
+  </main>
+</div>
+
+<a class="to-top" id="to-top" href="#main" aria-label="Back to top">↑</a>
+
+<script src="assets/explore.js"></script>
+</body>
+</html>
