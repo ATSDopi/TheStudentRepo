@@ -66,6 +66,7 @@
 | Diagrams | **Excalidraw** · **draw.io** | Fully free | [excalidraw.com](https://excalidraw.com) · [drawio.com](https://www.drawio.com) |
 | Focus | **Cold Turkey** · Pomodoro timers | Free tier (pro one-time) | [getcoldturkey.com](https://getcoldturkey.com) |
 | Focus (body doubling) | **MySession** — browser-based body doubling and virtual coworking, with 24/7 focus rooms and scheduled group and 1-on-1 sessions | First 15 sessions free, no credit card | [mysession.club](https://mysession.club) |
+| Focus (short videos) | **minulo** — opens Instagram, YouTube and 8 other social networks on iPhone and Android with Reels, Shorts and other short-video feeds hidden; messages and regular videos keep working | Free tier (hide the feeds); schedules, a daily limit and long blocks need Pro ($9.99/month or $39.99/year in the US) | [minulo.app](https://minulo.app/en/) |
 | Tasks/calendar | **Todoist** · **TickTick** · **Trello** · Google Calendar | Free tiers (task/board limits) | [todoist.com](https://todoist.com) · [trello.com](https://trello.com) |
 | File transfer | **LocalSend** · **PairDrop** (AirDrop alternatives) | Fully free | [localsend.org](https://localsend.org) · [pairdrop.net](https://pairdrop.net) |
 | Scan | **Adobe Scan** · phone-native document scan (Microsoft Lens retired in 2025) | Fully free | [adobe.com/scan](https://www.adobe.com/acrobat/mobile/scanner-app.html) |
