@@ -19,6 +19,7 @@
 | **MasterClass** | ~-15% on annual plans | Student Beans | [masterclass.com](https://www.masterclass.com) |
 | **Codecademy Pro Student** | ~35%+ off interactive coding courses | Student status | [codecademy.com/student-center](https://www.codecademy.com/student-center) |
 | **DataCamp Premium Student** | **-50%/yr** (~$164) or -30%/mo — 810+ data/AI courses | Student status | [datacamp.com/pricing/student](https://www.datacamp.com/pricing/student) |
+| **Nail Excel Pro** | **12 months free** ($59.99 value, renewable): interactive Excel & accounting courses, projects, timed interview tests | School email | [nailexcel.com](https://nailexcel.com/free-excel-course-for-students) |
 | **Financial Times student** | 16-19: **free** via FT Schools · uni students: **-50%** Standard Digital | School registration / student status | [ft.com](https://subs.ft.com/spa3_stu) |
 | **Mathematica Student Edition** | Full Mathematica at a fraction of pro price (also free via many unis) | Enrollment proof | [wolfram.com/student](https://www.wolfram.com/mathematica-student-edition/) |
 | **EndNote student** | ~$114 student license (vs ~$275 pro — often free via campus IT) | Enrollment proof | [endnote.com](https://endnote.com) |
