@@ -57,7 +57,7 @@
 |---|---|---|---|
 | ⭐ Flashcards | **Anki** — spaced repetition, the med-school standard | Fully free (iOS app paid once) | [apps.ankiweb.net](https://apps.ankiweb.net) |
 | **Knowt** | Free Quizlet alternative — unlimited flashcard sets, notes, all study modes (AI extras limited) | Free tier | [knowt.com](https://knowt.com) |
-| Self-quizzing | **Quizoly** — short multiple-choice quizzes with answers (capitals, flags, geography, science, history, French *brevet* exam revision) in 6 languages | Free, no signup (optional paid daily test) | [quizoly.com](https://quizoly.com/en) |
+| Self-quizzing | **Quizoly**: short multiple-choice quizzes with answers (capitals, flags, geography, science, history, French *brevet* exam revision) in 6 languages | Free, no signup (optional paid daily test) | [quizoly.com](https://quizoly.com/en) |
 | ⭐ Notes | **Obsidian** — markdown notes | Fully free (commercial use included since 2025) | [obsidian.md](https://obsidian.md) |
 | Notes (local-first) | **Anytype** · **AppFlowy** — Notion alternatives | Fully free | [anytype.io](https://anytype.io) · [appflowy.io](https://appflowy.io) |
 | Notes (simple) | **Simplenote** | Fully free | [simplenote.com](https://simplenote.com) |
