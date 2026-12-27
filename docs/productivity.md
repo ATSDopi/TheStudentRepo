@@ -50,6 +50,7 @@
 | **Readwise** | **-50%** all plans (highlights + Reader app) | Email hello@readwise.io + proof | [readwise.io](https://readwise.io/pricing) |
 | **DEVONthink** | Mac document/research manager — ~40% edu during back-to-school promos | Student proof | [devontechnologies.com](https://www.devontechnologies.com) |
 | **RemNote Pro** | **-25%** education discount (notes + flashcards + PDF annotation) | Institution email (auto-detected) | [remnote.com](https://www.remnote.com/pricing) |
+| **PurposeGate Pro** | **-50%** on the first year of the yearly plan ($44.99 instead of $89.99 in the US): iPhone app that puts a short pause in front of the apps you pick, during the hours you pick | Application in the app | [purposegate.com/help](https://purposegate.com/help) |
 
 ## 🆓 Free for everyone — study & productivity stack
 
