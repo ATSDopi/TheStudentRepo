@@ -42,7 +42,7 @@ Cloud credits, developer tools and **permanent free tiers** — the category whe
 | MySQL / SQLite | **Turso** (libSQL) | Generous free quota | [turso.tech](https://turso.tech) |
 | NoSQL / cache | **MongoDB Atlas M0** · **Upstash Redis** · **Firebase Spark** | 512 MB · 10K cmd/day · Spark limits | [mongodb.com](https://www.mongodb.com/atlas/database) · [upstash.com](https://upstash.com) · [firebase.google.com](https://firebase.google.com) |
 | Object storage | **Cloudflare R2** · **Backblaze B2** | 10 GB, no egress fees · 10 GB | [cloudflare.com/products/r2](https://www.cloudflare.com/products/r2/) · [backblaze.com/b2](https://www.backblaze.com/b2/cloud-storage.html) |
-| CI/CD | **GitHub Actions** | 2,000 min/mo private, unlimited on public repos | [github.com/features/actions](https://github.com/features/actions) |
+| CI/CD | **GitHub Actions** · **Zipline** (Linux runners for GitHub Actions) | 2,000 min/mo private, unlimited on public repos · 12,000 vCPU-min/mo (6,000 min on 2 vCPU) | [github.com/features/actions](https://github.com/features/actions) · [zipline.fast](https://zipline.fast/pricing) |
 | Static sites | **GitHub Pages** · **Codeberg Pages** | 1 GB site, 100 GB/mo bandwidth | [pages.github.com](https://pages.github.com) |
 | Tunnels / webhooks | **Cloudflare Tunnel** · **ngrok** · **Tailscale** | Unlimited · 1 online endpoint · 100 devices | [cloudflare.com](https://www.cloudflare.com/products/tunnel/) · [ngrok.com](https://ngrok.com) · [tailscale.com](https://tailscale.com) |
 | Transactional email | **Resend** · **Brevo** | 100/day · 300/day | [resend.com](https://resend.com) · [brevo.com](https://www.brevo.com) |
