@@ -6,10 +6,11 @@ Source of truth stays the markdown tables. This reads every docs/*.md file,
 extracts category/section/country structure + each offer row, and emits
 site/data.json consumed by the static explorer.
 
-Run from the repo root:  python site/build_data.py
+Run from the repo root:  python build_data.py
 """
 import json
 import re
+from datetime import datetime, timezone
 import os
 from pathlib import Path
 
@@ -193,7 +194,7 @@ def parse_countries(path: Path):
 
 def main():
     data = {
-        "generated": True,
+        "generated": datetime.now(timezone.utc).isoformat(),
         "site": "https://atsdopi.github.io/TheStudentRepo/",
         "repo": "https://github.com/ATSDopi/TheStudentRepo",
         "categories": [],
