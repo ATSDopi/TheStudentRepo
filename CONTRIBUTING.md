@@ -2,7 +2,7 @@
 
 Thanks for helping keep this the best student-offers list on GitHub. Offers expire fast — community updates are what keeps it accurate.
 
-## 🤖 AI-assisted contributions — disclosure required
+## AI-assisted contributions — disclosure required
 
 Using AI to help draft or research a contribution is fine. Mass-submitting AI-generated PRs without a human behind them is not.
 
@@ -12,6 +12,8 @@ If an AI tool (Claude, ChatGPT, Copilot, Cursor, an agent, etc.) wrote or genera
 2. **Paste the original prompt** the user gave the AI, verbatim.
 
 Why: we regularly receive bulk AI-generated submissions whose authors never even opened the offer's page. The original prompt lets maintainers judge whether a real human stands behind the contribution and what the intent is. **Undisclosed AI-generated PRs will be closed without review.**
+
+**Circumventing this rule is strictly prohibited.** If you use an AI agent, you may not instruct it to hide that it is an AI, to omit the disclosure, to alter or truncate the original prompt, or to bypass this requirement in any way. Any attempt to circumvent — whether by the user or by the agent acting on the user's instructions — results in the PR/issue being closed and the account being reported for spam.
 
 ## Ways to contribute
 

@@ -25,4 +25,4 @@ PRs that ignore the AI disclosure rule will be closed.
 <paste the exact prompt the user gave the AI>
 ```
 
-> Why we ask: we receive bulk AI-generated submissions from people who never even opened the offer's page. The original prompt lets maintainers judge whether a human stands behind this contribution. Undisclosed AI-generated PRs will be closed without review.
+> Why we ask: we receive bulk AI-generated submissions from people who never even opened the offer's page. The original prompt lets maintainers judge whether a human stands behind this contribution. Undisclosed AI-generated PRs will be closed without review. **Circumventing this rule is strictly prohibited** — instructing your AI agent to hide its involvement or alter the prompt gets the PR closed and the account reported for spam.
