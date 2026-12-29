@@ -2099,9 +2099,9 @@
       },
       {
        "name": "Uptime / cron monitoring",
-       "what": "UptimeRobot · Healthchecks.io · 12happy",
+       "what": "UptimeRobot · Healthchecks.io · 12happy · Upwatchly",
        "starred": false,
-       "verify": "50 monitors · 20 checks · 50 monitors (5-min checks, 1 status page, no card)",
+       "verify": "50 monitors · 20 checks · 50 monitors (5-min checks, 1 status page, no card) · 20 monitors and 20 cron healthchecks",
        "links": [
         {
          "label": "uptimerobot.com",
@@ -2114,6 +2114,10 @@
         {
          "label": "12hpy.com",
          "url": "https://www.12hpy.com/pricing"
+        },
+        {
+         "label": "upwatchly.com",
+         "url": "https://upwatchly.com/pricing/"
         }
        ],
        "url": "https://uptimerobot.com"
@@ -5922,17 +5926,17 @@
        "url": "https://www.theforage.com"
       },
       {
-       "name": "Google Interview Warmup",
-       "what": "AI practice questions + answer analysis",
+       "name": "Interview Practice",
+       "what": "Questions in 15 fields (first job, internship, nursing, sales, data, software) that you answer out loud or typed, then your words, time, pace and fillers",
        "starred": false,
-       "verify": "Fully free",
+       "verify": "Fully free, no account",
        "links": [
         {
-         "label": "grow.google/interview-warmup",
-         "url": "https://grow.google/certificates/interview-warmup/"
+         "label": "interviewwhisperer.app",
+         "url": "https://interviewwhisperer.app/tools/interview-practice"
         }
        ],
-       "url": "https://grow.google/certificates/interview-warmup/"
+       "url": "https://interviewwhisperer.app/tools/interview-practice"
       },
       {
        "name": "Aethel",
@@ -6185,7 +6189,7 @@
    "icon": "brain",
    "tagline": "Anki, Obsidian, everyday tools",
    "order": 7,
-   "count": 150,
+   "count": 152,
    "sections": [
     {
      "title": "Student offers — verification required",
@@ -6762,6 +6766,19 @@
         }
        ],
        "url": "https://www.remnote.com/pricing"
+      },
+      {
+       "name": "PurposeGate Pro",
+       "what": "50% on the first year of the yearly plan ($44.99 instead of $89.99 in the US): iPhone app that puts a short pause in front of the apps you pick, during the hours you pick",
+       "starred": false,
+       "verify": "Application in the app",
+       "links": [
+        {
+         "label": "purposegate.com/help",
+         "url": "https://purposegate.com/help"
+        }
+       ],
+       "url": "https://purposegate.com/help"
       }
      ],
      "subsections": {}
@@ -7426,6 +7443,19 @@
         }
        ],
        "url": "https://utilnest.in"
+      },
+      {
+       "name": "Knwdle",
+       "what": "College search for India and the US, plus grade, GPA, attendance and FAFSA estimate calculators",
+       "starred": false,
+       "verify": "Free, no signup",
+       "links": [
+        {
+         "label": "knwdle.com",
+         "url": "https://knwdle.com"
+        }
+       ],
+       "url": "https://knwdle.com"
       },
       {
        "name": "remove.bg",
@@ -19051,7 +19081,7 @@
   }
  ],
  "stats": {
-  "offers": 1531,
+  "offers": 1533,
   "countries": 141,
   "categories": 11
  }
