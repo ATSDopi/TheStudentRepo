@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:43:45.347847+00:00",
+ "generated": "2026-12-29T20:36:32.318196+00:00",
  "site": "https://atsdopi.github.io/TheStudentRepo/",
  "repo": "https://github.com/ATSDopi/TheStudentRepo",
  "categories": [
@@ -1915,13 +1915,17 @@
       },
       {
        "name": "CI/CD",
-       "what": "GitHub Actions",
+       "what": "GitHub Actions · Zipline (Linux runners for GitHub Actions)",
        "starred": false,
-       "verify": "2,000 min/mo private, unlimited on public repos",
+       "verify": "2,000 min/mo private, unlimited on public repos · 12,000 vCPU-min/mo (6,000 min on 2 vCPU)",
        "links": [
         {
          "label": "github.com/features/actions",
          "url": "https://github.com/features/actions"
+        },
+        {
+         "label": "zipline.fast",
+         "url": "https://zipline.fast/pricing"
         }
        ],
        "url": "https://github.com/features/actions"
