@@ -3961,7 +3961,7 @@
    "icon": "book-open",
    "tagline": "Free courses & certificates",
    "order": 5,
-   "count": 109,
+   "count": 110,
    "sections": [
     {
      "title": "Student offers — verification required",
@@ -4462,6 +4462,19 @@
         }
        ],
        "url": "https://jlptread.com"
+      },
+      {
+       "name": "HSK Read",
+       "what": "Graded Chinese reading — ~370 short texts by HSK level (1-6) with optional pinyin + comprehension questions; free printable character worksheets and pinyin chart",
+       "starred": false,
+       "verify": "Free articles without account; audio/lookups need free account; optional Pro",
+       "links": [
+        {
+         "label": "hskread.com",
+         "url": "https://hskread.com/articles"
+        }
+       ],
+       "url": "https://hskread.com/articles"
       },
       {
        "name": "Hugging Face Learn",
@@ -5467,7 +5480,7 @@
    "icon": "briefcase",
    "tagline": "CV builders, fellowships, jobs",
    "order": 6,
-   "count": 57,
+   "count": 59,
    "sections": [
     {
      "title": "Student programs & paid fellowships — application required",
@@ -5736,6 +5749,32 @@
         }
        ],
        "url": "https://hackclub.com"
+      }
+     ],
+     "subsections": {}
+    },
+    {
+     "title": "Free for everyone — find your path",
+     "kind": "free",
+     "offers": [
+      {
+       "name": "Resource",
+       "what": "What you get",
+       "starred": false,
+       "verify": "Limits"
+      },
+      {
+       "name": "cv.cm Career Test",
+       "what": "36-question interest test based on the Holland RIASEC model — gives your three-letter code + careers that fit; results map to O*NET occupation listings",
+       "starred": false,
+       "verify": "Fully free, no account",
+       "links": [
+        {
+         "label": "cv.cm",
+         "url": "https://cv.cm/en/tests/career/"
+        }
+       ],
+       "url": "https://cv.cm/en/tests/career/"
       }
      ],
      "subsections": {}
@@ -6202,7 +6241,7 @@
    "icon": "brain",
    "tagline": "Anki, Obsidian, everyday tools",
    "order": 7,
-   "count": 155,
+   "count": 156,
    "sections": [
     {
      "title": "Student offers — verification required",
@@ -6833,6 +6872,19 @@
        "url": "https://knowt.com"
       },
       {
+       "name": "Flashcard web pages",
+       "what": "BrewPage — publish a flashcard deck as a web page and share the link; classmates study in the browser without an account",
+       "starred": false,
+       "verify": "Free (no paid plan); deck stays online 30 days without account, 90 with free profile",
+       "links": [
+        {
+         "label": "brewpage.app",
+         "url": "https://brewpage.app/templates/flashcard-deck"
+        }
+       ],
+       "url": "https://brewpage.app/templates/flashcard-deck"
+      },
+      {
        "name": "Self-quizzing",
        "what": "Quizoly: short multiple-choice quizzes with answers (capitals, flags, geography, science, history, French *brevet* exam revision) in 6 languages",
        "starred": false,
@@ -7011,6 +7063,19 @@
         }
        ],
        "url": "https://todoist.com"
+      },
+      {
+       "name": "Day planning",
+       "what": "SelfMosaic — type your next class and what you need to do (\"revision 20 min\"), it suggests where study slots fit in your day",
+       "starred": false,
+       "verify": "Free tier: plan and save in browser without account; optional paid plan",
+       "links": [
+        {
+         "label": "selfmosaic.app",
+         "url": "https://selfmosaic.app/"
+        }
+       ],
+       "url": "https://selfmosaic.app/"
       },
       {
        "name": "File transfer",
@@ -7456,19 +7521,6 @@
         }
        ],
        "url": "https://tinywow.com"
-      },
-      {
-       "name": "500Toolbox",
-       "what": "518 free tools: PDF, image, converter, calculator and developer utilities, plus AI background remover and OCR",
-       "starred": false,
-       "verify": "Free, no signup",
-       "links": [
-        {
-         "label": "500toolbox.com",
-         "url": "https://www.500toolbox.com/"
-        }
-       ],
-       "url": "https://www.500toolbox.com/"
       },
       {
        "name": "UtilNest",
@@ -9061,7 +9113,7 @@
    "icon": "piggy-bank",
    "tagline": "No-fee accounts, budgeting",
    "order": 9,
-   "count": 34,
+   "count": 35,
    "sections": [
     {
      "title": "Student offers — verification required",
@@ -9466,6 +9518,19 @@
         }
        ],
        "url": "https://buynothingproject.org"
+      },
+      {
+       "name": "Student rent comparison",
+       "what": "CatCasa — compare the total cost of two rooms: cash needed in month one + commute time to class",
+       "starred": false,
+       "verify": "Fully free, no account",
+       "links": [
+        {
+         "label": "catcasa.io",
+         "url": "https://catcasa.io/en/guides/rent-comparison"
+        }
+       ],
+       "url": "https://catcasa.io/en/guides/rent-comparison"
       }
      ],
      "subsections": {}
@@ -19133,7 +19198,7 @@
   }
  ],
  "stats": {
-  "offers": 1537,
+  "offers": 1542,
   "countries": 141,
   "categories": 11
  }
