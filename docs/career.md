@@ -27,6 +27,12 @@
 | **Kickresume Premium** | **6 months Premium free** (AI resume builder, ATS checker) | ISIC / ITIC / UNiDAYS | [kickresume.com/students](https://www.kickresume.com/en/students/) |
 | ⭐ **Hack Club (13-18)** | Nonprofit teen maker community — **free hardware grants up to $400**, PCB kits, hackathons, fiscal sponsorship | Age 13-18 + project submission | [hackclub.com](https://hackclub.com) |
 
+## 🆓 Free for everyone — find your path
+
+| Resource | What you get | Limits | Link |
+|---|---|---|---|
+| **cv.cm Career Test** | 36-question interest test based on the Holland RIASEC model — gives your three-letter code + careers that fit; results map to O*NET occupation listings | Fully free, no account | [cv.cm](https://cv.cm/en/tests/career/) |
+
 ## 🆓 Free for everyone — CV & resume
 
 | Tool | What you get | Limits | Link |

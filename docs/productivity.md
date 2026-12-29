@@ -58,6 +58,7 @@
 |---|---|---|---|
 | ⭐ Flashcards | **Anki** — spaced repetition, the med-school standard | Fully free (iOS app paid once) | [apps.ankiweb.net](https://apps.ankiweb.net) |
 | **Knowt** | Free Quizlet alternative — unlimited flashcard sets, notes, all study modes (AI extras limited) | Free tier | [knowt.com](https://knowt.com) |
+| Flashcard web pages | **BrewPage** — publish a flashcard deck as a web page and share the link; classmates study in the browser without an account | Free (no paid plan); deck stays online 30 days without account, 90 with free profile | [brewpage.app](https://brewpage.app/templates/flashcard-deck) |
 | Self-quizzing | **Quizoly**: short multiple-choice quizzes with answers (capitals, flags, geography, science, history, French *brevet* exam revision) in 6 languages | Free, no signup (optional paid daily test) | [quizoly.com](https://quizoly.com/en) |
 | ⭐ Notes | **Obsidian** — markdown notes | Fully free (commercial use included since 2025) | [obsidian.md](https://obsidian.md) |
 | Notes (local-first) | **Anytype** · **AppFlowy** — Notion alternatives | Fully free | [anytype.io](https://anytype.io) · [appflowy.io](https://appflowy.io) |
@@ -70,6 +71,7 @@
 | Focus (body doubling) | **MySession** — browser-based body doubling and virtual coworking, with 24/7 focus rooms and scheduled group and 1-on-1 sessions | First 15 sessions free, no credit card | [mysession.club](https://mysession.club) |
 | Focus (short videos) | **minulo** — opens Instagram, YouTube and 8 other social networks on iPhone and Android with Reels, Shorts and other short-video feeds hidden; messages and regular videos keep working | Free tier (hide the feeds); schedules, a daily limit and long blocks need Pro ($9.99/month or $39.99/year in the US) | [minulo.app](https://minulo.app/en/) |
 | Tasks/calendar | **Todoist** · **TickTick** · **Trello** · Google Calendar | Free tiers (task/board limits) | [todoist.com](https://todoist.com) · [trello.com](https://trello.com) |
+| Day planning | **SelfMosaic** — type your next class and what you need to do ("revision 20 min"), it suggests where study slots fit in your day | Free tier: plan and save in browser without account; optional paid plan | [selfmosaic.app](https://selfmosaic.app/) |
 | File transfer | **LocalSend** · **PairDrop** (AirDrop alternatives) | Fully free | [localsend.org](https://localsend.org) · [pairdrop.net](https://pairdrop.net) |
 | Scan | **Adobe Scan** · phone-native document scan (Microsoft Lens retired in 2025) | Fully free | [adobe.com/scan](https://www.adobe.com/acrobat/mobile/scanner-app.html) |
 | Passwords | **Bitwarden** | Fully free (premium optional) | [bitwarden.com](https://bitwarden.com) |
@@ -112,7 +114,6 @@ All fully free, no limits.
 | **DownDetector** | Is the site down for everyone or just you? | Fully free | [downdetector.com](https://downdetector.com) |
 | **Photopea** | Photoshop in the browser | Free w/ ads | [photopea.com](https://www.photopea.com) |
 | **TinyWow / iLovePDF** | PDF & file tools | Free w/ ads / limits | [tinywow.com](https://tinywow.com) · [ilovepdf.com](https://www.ilovepdf.com) |
-| **500Toolbox** | 518 free tools: PDF, image, converter, calculator and developer utilities, plus AI background remover and OCR | Free, no signup | [500toolbox.com](https://www.500toolbox.com/) |
 | **UtilNest** | Browser tools for PDFs, images & calculators — incl. photo/signature resizers at exact exam-form sizes (SSC/UPSC/NEET…) | Free, no signup | [utilnest.in](https://utilnest.in) |
 | **Knwdle** | College search for India and the US, plus grade, GPA, attendance and FAFSA estimate calculators | Free, no signup | [knwdle.com](https://knwdle.com) |
 | **remove.bg** | Instant background removal | Free low-res only | [remove.bg](https://www.remove.bg) |

@@ -52,6 +52,7 @@ The **Free cert?** column tells you whether you can get a certificate without pa
 | **Build Your Own X / free-for.dev** | Recreate Redis/Docker/Git from scratch · the master list of dev freebies | — | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) · [free-for.dev](https://free-for.dev) |
 | **Refactoring.Guru** | Free design patterns & architecture guides | — | [refactoring.guru](https://refactoring.guru) |
 | **JLPT Read** | Japanese study tools — furigana converter, kanji stroke-order, typing drills, printable worksheets + graded reading | Free (no login), optional paid story archive | [jlptread.com](https://jlptread.com) |
+| **HSK Read** | Graded Chinese reading — ~370 short texts by HSK level (1-6) with optional pinyin + comprehension questions; free printable character worksheets and pinyin chart | Free articles without account; audio/lookups need free account; optional Pro | [hskread.com](https://hskread.com/articles) |
 | **Hugging Face Learn** | Free NLP/agents/audio courses + cert | — | [hf.co/learn](https://hf.co/learn) |
 | **SQLBolt / Mode SQL** | Interactive SQL tutorials | — | [sqlbolt.com](https://sqlbolt.com) |
 | **MDN Web Docs / web.dev** | The web platform references | — | [developer.mozilla.org](https://developer.mozilla.org) · [web.dev](https://web.dev) |

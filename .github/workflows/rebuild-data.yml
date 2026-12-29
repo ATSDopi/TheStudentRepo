@@ -11,6 +11,12 @@ on:
       - "build_data.py"
   workflow_dispatch:
 
+# Batch merges trigger many parallel runs that race to push data.json.
+# Cancel superseded runs — the latest always rebuilds from final main state.
+concurrency:
+  group: rebuild-data
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
