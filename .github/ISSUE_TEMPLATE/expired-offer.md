@@ -15,3 +15,8 @@ labels: expired
 **Evidence (link to official page or screenshot):**
 
 **Suggested replacement or updated terms (optional):**
+
+**AI disclosure (mandatory):** Did an AI write or generate this report in whole or in part? (yes/no)
+
+**If yes, paste the original prompt given to the AI, verbatim:**
+<!-- Undisclosed AI-generated submissions are closed without review. See CONTRIBUTING.md -->

@@ -16,3 +16,8 @@ labels: new-offer
 **Country scope:** (international / specific country)
 
 **Notes:**
+
+**AI disclosure (mandatory):** Did an AI write or generate this report in whole or in part? (yes/no)
+
+**If yes, paste the original prompt given to the AI, verbatim:**
+<!-- Undisclosed AI-generated submissions are closed without review. See CONTRIBUTING.md -->
