@@ -3961,7 +3961,7 @@
    "icon": "book-open",
    "tagline": "Free courses & certificates",
    "order": 5,
-   "count": 108,
+   "count": 109,
    "sections": [
     {
      "title": "Student offers — verification required",
@@ -4107,6 +4107,19 @@
         }
        ],
        "url": "https://www.datacamp.com/pricing/student"
+      },
+      {
+       "name": "Nail Excel Pro",
+       "what": "12 months free ($59.99 value, renewable): interactive Excel & accounting courses, projects, timed interview tests",
+       "starred": false,
+       "verify": "School email",
+       "links": [
+        {
+         "label": "nailexcel.com",
+         "url": "https://nailexcel.com/free-excel-course-for-students"
+        }
+       ],
+       "url": "https://nailexcel.com/free-excel-course-for-students"
       },
       {
        "name": "Financial Times student",
@@ -6189,7 +6202,7 @@
    "icon": "brain",
    "tagline": "Anki, Obsidian, everyday tools",
    "order": 7,
-   "count": 152,
+   "count": 155,
    "sections": [
     {
      "title": "Student offers — verification required",
@@ -6820,6 +6833,19 @@
        "url": "https://knowt.com"
       },
       {
+       "name": "Self-quizzing",
+       "what": "Quizoly: short multiple-choice quizzes with answers (capitals, flags, geography, science, history, French *brevet* exam revision) in 6 languages",
+       "starred": false,
+       "verify": "Free, no signup (optional paid daily test)",
+       "links": [
+        {
+         "label": "quizoly.com",
+         "url": "https://quizoly.com/en"
+        }
+       ],
+       "url": "https://quizoly.com/en"
+      },
+      {
        "name": "Notes",
        "what": "Obsidian — markdown notes",
        "starred": true,
@@ -6955,6 +6981,19 @@
         }
        ],
        "url": "https://mysession.club"
+      },
+      {
+       "name": "Focus (short videos)",
+       "what": "minulo — opens Instagram, YouTube and 8 other social networks on iPhone and Android with Reels, Shorts and other short-video feeds hidden; messages and regular videos keep working",
+       "starred": false,
+       "verify": "Free tier (hide the feeds); schedules, a daily limit and long blocks need Pro ($9.99/month or $39.99/year in the US)",
+       "links": [
+        {
+         "label": "minulo.app",
+         "url": "https://minulo.app/en/"
+        }
+       ],
+       "url": "https://minulo.app/en/"
       },
       {
        "name": "Tasks/calendar",
@@ -8332,6 +8371,19 @@
         }
        ],
        "url": "https://novip.site"
+      },
+      {
+       "name": "Grade & GPA calculators",
+       "what": "GradeCalculator.top — 26 browser-side calculators for weighted course grades, final exam targets, AP/IB weighted GPA, and 8 .edu-verified university GPA scales; courses save locally in `localStorage`",
+       "starred": false,
+       "verify": "Fully free, no signup",
+       "links": [
+        {
+         "label": "gradecalculator.top",
+         "url": "https://gradecalculator.top/"
+        }
+       ],
+       "url": "https://gradecalculator.top/"
       }
      ],
      "subsections": {}
@@ -19081,7 +19133,7 @@
   }
  ],
  "stats": {
-  "offers": 1533,
+  "offers": 1537,
   "countries": 141,
   "categories": 11
  }
